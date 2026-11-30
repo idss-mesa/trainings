@@ -3357,8 +3357,7 @@ further along.
 2. Press ++ctrl+b++, let go, then press ++c++.
 
     You should see: an empty terminal with a new prompt, which begins `(geospatial)`.
-    The counter is out of sight, in the first window. This is a second window of the
-    same session.
+    The counter is out of sight, in the first window.
 
 3. List the windows:
 
@@ -3421,8 +3420,7 @@ the app again, and see
 - Anything the command writes should go under `~/data-store`. The rest of the app is
   deleted when it stops.
 - [Stop an app and find your results](https://idss-mesa.github.io/trainings/tutorials/stop-app-find-results/)
-- Reference: [MESA CLI (Cloud Shell), "First steps"](https://idss-mesa.github.io/docs/apps/cli/#first-steps),
-  for splitting a window in two.
+- Reference: [MESA CLI (Cloud Shell), "First steps"](https://idss-mesa.github.io/docs/apps/cli/#first-steps).
 
 *Not yet validated by a person. Drafted with [AI assistance](https://idss-mesa.github.io/trainings/about/ai-disclosure/) on 2026-11-17 and followed once in the app that day.*
 
@@ -4331,8 +4329,8 @@ tutorials show you how to find out where.
 
 **readings.csv** and **readings_august.csv**
 
-The two files have the same columns. The first holds July 2026 and the second August
-2026. The tutorials use `readings.csv` unless they say otherwise.
+The two files have the same columns. The tutorials use `readings.csv` unless they say
+otherwise.
 
 | Column | Meaning |
 | --- | --- |
@@ -4348,8 +4346,6 @@ The two files have the same columns. The first holds July 2026 and the second Au
 | `gauge_id` | Which gauge |
 | `longitude` | Longitude in decimal degrees, WGS 84; negative is west |
 | `latitude` | Latitude in decimal degrees, WGS 84 |
-
-The coordinates are invented and mark no real instruments.
 
 **observations.csv**
 
@@ -4380,8 +4376,8 @@ July. The observations cover 10 to 16 July 2026 in local time.
         urlretrieve(base + name, name)
     ```
 
-The five files then appear in `mesa-practice`, beside the notebook. Because the folder is in
-your Data Store, they are still there the next time you start an app.
+The five files then appear in `mesa-practice`, and stay in your Data Store after the
+app stops.
 
 You can also download the files from the links above and upload them with the
 portal's Data Browser; see
@@ -7184,9 +7180,7 @@ since step 1, and the view went with it. Run step 1 again, then repeat the step.
   in pandas.
 - [Bring two units onto one scale before comparing](https://idss-mesa.github.io/trainings/tutorials/convert-units-before-comparing/)
 - Reference: [FROM and JOIN clauses](https://duckdb.org/docs/stable/sql/query_syntax/from)
-  in the DuckDB documentation, and
-  [MESA JupyterLab](https://idss-mesa.github.io/docs/apps/jupyterlab/) for what the app
-  contains.
+  in the DuckDB documentation.
 
 *Not yet validated by a person in MESA JupyterLab. Drafted with [AI assistance](https://idss-mesa.github.io/trainings/about/ai-disclosure/) on 2026-11-15; the code was run there on 2026-11-16 (pandas 3.1.1, DuckDB 2.0.0).*
 
@@ -8163,8 +8157,8 @@ at <https://chat.cyverse.ai> under **Course → API Key**.
     It shows your username: press Enter to accept it. Then type your CyVerse password.
 
     You should see: `Verifying against /iplant/home/` and your username, then
-    `Authenticated as` and your username. The agents now act as you, with access to
-    your own files. Without this step they can read public data only.
+    `Authenticated as` and your username. Without this step the agents can read
+    public data only.
 
 3. Connect the language model:
 
@@ -8221,11 +8215,9 @@ before you signed in, so its tools are still anonymous. Quit the agent, run
 Type `/exit`, run the `source` line in step 3, and start `opencode` again.
 
 **`cyverse-login` stays on `Verifying`, or says `the login test failed`.** The Data
-Store did not answer, which is not always a wrong password, and you are signed out
-again. Do not keep retrying: CyVerse blocks addresses that look like crawlers. Wait a
-few minutes, check <https://status.cyverse.org>, and sign in once more.
-<https://unblockme.cyverse.org> lifts a block on your own computer; it is not yet known
-whether it helps for an app.
+Store did not answer, which is not always a wrong password. Do not keep retrying:
+CyVerse blocks addresses that look like crawlers. Wait a few minutes, check
+<https://status.cyverse.org>, and sign in once more.
 
 ## Next
 
@@ -8234,8 +8226,7 @@ whether it helps for an app.
   [Keep tokens and passwords out of saved files](https://idss-mesa.github.io/trainings/tutorials/keep-secrets-out-of-files/).
 - Signing in lasts only as long as the app: repeat steps 2 and 3 in each new session.
 - Reference: [AI agents in the MESA apps](https://idss-mesa.github.io/docs/apps/agents/),
-  for the other agents (`claude`, `codex`, `agy`), using your own account with an
-  agent's vendor, and local models on a GPU.
+  for the other agents and for local models.
 
 *Not yet validated by a person in MESA JupyterLab. Drafted with [AI assistance](https://idss-mesa.github.io/trainings/about/ai-disclosure/) on 2026-11-12 from the MESA documentation; all six steps were run in MESA JupyterLab on 2026-11-18.*
 
@@ -8484,11 +8475,9 @@ terminal. Run the `source` line from step 3 of
 ## Next
 
 - Remove the scratch folder: `rm -r ~/work/agent-test`.
-- [When to stop and ask](https://idss-mesa.github.io/trainings/explainers/when-to-stop-and-ask/): which steps should wait
-  for you, whatever the agent's rules allow.
-- [See which tool servers your agent can use](https://idss-mesa.github.io/trainings/tutorials/see-an-agents-tools/): these rules
-  cover the agent's own tools. What a tool server may change in your Data Store is a
-  separate question.
+- [When to stop and ask](https://idss-mesa.github.io/trainings/explainers/when-to-stop-and-ask/)
+- [See which tool servers your agent can use](https://idss-mesa.github.io/trainings/tutorials/see-an-agents-tools/): what a tool
+  server may change in your Data Store is a separate question.
 - [Read back what an agent ran](https://idss-mesa.github.io/trainings/tutorials/read-what-an-agent-ran/)
 - Reference: [AI agents in the MESA apps](https://idss-mesa.github.io/docs/apps/agents/).
 
@@ -8982,8 +8971,8 @@ row uses the answer tested in
     You should see: that the example row passes all four.
 
 5. Add a row each time an assistant helps, at the moment it happens, including the
-   answers you rejected. Under **Tool and model**, write the command you started and
-   the model it used, for example the agent's name and the model name it reports.
+   answers you rejected. Under **Tool and model**, write the agent's name and the
+   model it reports.
 
     You should see: one row for each assisted step, in the order they happened.
 
@@ -9007,11 +8996,9 @@ from the first. Double-click the cell, make the two lines match, and press
 
 ## Next
 
-- [Check an AI-suggested result against the data](https://idss-mesa.github.io/trainings/tutorials/check-a-suggested-result/), for
-  the check behind the example row.
+- [Check an AI-suggested result against the data](https://idss-mesa.github.io/trainings/tutorials/check-a-suggested-result/)
 - [Sign in and start an AI agent in a MESA app](https://idss-mesa.github.io/trainings/tutorials/start-an-ai-agent/)
-- Reference: [AI agents in the MESA apps](https://idss-mesa.github.io/docs/apps/agents/),
-  for the agents each app includes and how each connects to a model.
+- Reference: [AI agents in the MESA apps](https://idss-mesa.github.io/docs/apps/agents/).
 
 *Not yet validated in MESA JupyterLab. Drafted with [AI assistance](https://idss-mesa.github.io/trainings/about/ai-disclosure/) on 2026-11-15 from the MESA documentation and the JupyterLab documentation.*
 
@@ -11342,9 +11329,9 @@ sources:
     were followed on the live portal. Nobody has yet followed it from start to finish:
     it needs two accounts. [Tell us what you find](https://github.com/idss-mesa/trainings/issues).
 
-You cannot tell from the inside whether your folder holds everything. You know where
-the files are, what to run first, and what the answer should be. The test is to give
-the folder to someone who knows none of that, and to say nothing while they try.
+You know where your files are, what to run first, and what the answer should be, so
+you cannot tell whether your folder holds everything. The test is to give it to
+someone who knows none of that, and to say nothing while they try.
 
 **You will:** know whether a colleague can rerun your notebook, without your help,
 and get your result.
@@ -11371,13 +11358,11 @@ who can [sign in to the MESA Portal](https://idss-mesa.github.io/trainings/tutor
    folder's name, and the sentence "Run the notebook from a fresh start and tell me
    what you get." Keep the result from step 1 to yourself.
 
-    You should see: a message with no instructions in it. Anything else they need
-    should already be in the folder.
+    You should see: a message with no instructions in it.
 
-4. Your colleague opens **Data Browser**, clicks **User Shared**, opens the folder
-   named with your username, and then your folder. They download each file with the
-   download button on its card, and upload the files into a folder of their own
-   under **My Files**.
+4. Your colleague opens **Data Browser**, clicks **User Shared**, then your username,
+   then your folder. They download each file and upload it into a folder of their
+   own under **My Files**.
 
     They should see: the same files in a folder where the header says **Owner**.
 
@@ -11404,18 +11389,15 @@ before you shared the folder, and did not need to ask you anything.
 ## If it didn't
 
 **Your colleague cannot find your name under User Shared.** That list is refreshed
-every few minutes, so a folder shared a moment ago may not be there yet. It also
-shows 25 people to a page: they click **Next** until they reach your username. If it
-is still missing after ten minutes, open the share dialog and check that their
-username is under **Current Permissions**.
+every few minutes and shows 25 people to a page: they click **Next** to reach your
+username. If it is still missing after ten minutes, check that their username is
+under **Current Permissions** in the share dialog.
 
 ## Next
 
-- [Say where your input data came from](https://idss-mesa.github.io/trainings/tutorials/say-where-data-came-from/), which answers
-  the question a colleague most often asks.
-- [Stop sharing a folder](https://idss-mesa.github.io/trainings/tutorials/stop-sharing-a-folder/), when the test is over.
-- Reference: [Managing data, "Share data"](https://idss-mesa.github.io/docs/portal/data/#share-data)
-  and ["Upload, create, move, and delete"](https://idss-mesa.github.io/docs/portal/data/#upload-create-move-and-delete).
+- [Say where your input data came from](https://idss-mesa.github.io/trainings/tutorials/say-where-data-came-from/)
+- [Stop sharing a folder](https://idss-mesa.github.io/trainings/tutorials/stop-sharing-a-folder/)
+- Reference: [Managing data, "Share data"](https://idss-mesa.github.io/docs/portal/data/#share-data).
 
 *Not yet validated on the live portal. Drafted with [AI assistance](https://idss-mesa.github.io/trainings/about/ai-disclosure/) on 2026-11-15 from the MESA documentation.*
 
@@ -11648,8 +11630,7 @@ stay with the text as you typed it.
   put under **Source**. Its steps name JupyterLab's menus; in RStudio, open
   `README.md` from **File → Open File...** and save with the same disk button.
 - [Record the R and package versions a result depends on](https://idss-mesa.github.io/trainings/tutorials/r-record-software-versions/)
-- [Add metadata to a file or folder](https://idss-mesa.github.io/trainings/tutorials/add-metadata/), which makes the same facts
-  searchable by tools.
+- [Add metadata to a file or folder](https://idss-mesa.github.io/trainings/tutorials/add-metadata/)
 - The same task in JupyterLab: [Write a README for a data folder](https://idss-mesa.github.io/trainings/tutorials/write-a-readme/).
 
 *Not yet validated by a person in MESA RStudio Geospatial. Drafted with [AI assistance](https://idss-mesa.github.io/trainings/about/ai-disclosure/) on 2026-11-17 and followed there once that day (R 4.6.2).*
@@ -11809,9 +11790,9 @@ sources:
     assistant that drafted this page. The rest comes from the MESA documentation.
     [Tell us what you find](https://github.com/idss-mesa/trainings/issues).
 
-You cannot tell from the inside whether your folder holds everything. You know where
-the files are, what to run, and what the answer should be. The test is to give the
-folder to someone who knows none of that, and to say nothing while they try.
+You know where your files are, what to run, and what the answer should be, so you
+cannot tell whether your folder holds everything. The test is to give it to someone
+who knows none of that, and to say nothing while they try.
 
 **You will:** know whether a colleague can rerun your script, without your help, and
 get your result.
@@ -11823,11 +11804,10 @@ who can [sign in to the MESA Portal](https://idss-mesa.github.io/trainings/tutor
 
 ## Steps
 
-1. Choose one result your script prints and write it down outside the folder: a row
-   count, a total, or its last line.
+1. Choose one result your script prints and write it down outside the folder.
 
-    You should see: one number or one line, in a note or a message draft. For
-    `checks.R`, the two flag counts will do: `S` 2, `<NA>` 150.
+    You should see: one number or one line, in a note. For `checks.R`, the two flag
+    counts will do: `S` 2, `<NA>` 150.
 
 2. Share the folder with your colleague, with **Read** access, as in
    [Share a folder with a collaborator](https://idss-mesa.github.io/trainings/tutorials/share-a-folder/).
@@ -11838,19 +11818,16 @@ who can [sign in to the MESA Portal](https://idss-mesa.github.io/trainings/tutor
    folder's name, and the sentence "Run the script in a new RStudio session and tell
    me what you get." Keep the result from step 1 to yourself.
 
-    You should see: a message with no instructions in it. Anything else they need
-    should already be in the folder.
+    You should see: a message with no instructions in it.
 
-4. Your colleague opens **Data Browser**, clicks **User Shared**, opens the folder
-   named with your username, and then your folder. They download each file with the
-   download button on its card, and upload the files into a folder of their own
-   under **My Files**.
+4. Your colleague opens **Data Browser**, clicks **User Shared**, then your username,
+   then your folder. They download each file and upload it into a folder of their
+   own under **My Files**.
 
     They should see: the same files in a folder where the header says **Owner**.
 
-5. Your colleague starts [MESA RStudio Geospatial](https://idss-mesa.github.io/trainings/tutorials/r-load-a-file/) and, in the
-   **Console**, goes to their copy and runs the script, with their own username and
-   folder name in the first line:
+5. In the **Console** of [MESA RStudio Geospatial](https://idss-mesa.github.io/trainings/tutorials/r-load-a-file/), your colleague
+   runs the script from their copy, with their own username and folder name:
 
     ```r
     setwd("~/data-store/home/<your username>/mesa-practice")
@@ -11858,17 +11835,15 @@ who can [sign in to the MESA Portal](https://idss-mesa.github.io/trainings/tutor
     ```
 
     They should see: the lines of the script and what each prints, with no line that
-    begins `Error`. A session that has just started has nothing in its
-    **Environment**, so the script gets no help from earlier work.
+    begins `Error`.
 
-6. Your colleague tells you three things: whether it ran without an error, the result
-   they got, and every question they wanted to ask you on the way.
+6. Your colleague tells you whether it ran without an error, the result they got,
+   and every question they wanted to ask on the way.
 
     You should see: their result equal to the one you wrote down in step 1.
 
 7. Treat each question, and each difference, as something missing from the folder.
-   Add it to the README or to the comment at the top of the script, then ask them to
-   run it once more.
+   Add it to the README or the script's opening comment, then ask for one more run.
 
     You should see: a second run with no questions.
 
@@ -11880,21 +11855,18 @@ you shared the folder, and did not need to ask you anything.
 ## If it didn't
 
 **Your colleague cannot find your name under User Shared.** That list is refreshed
-every few minutes, so a folder shared a moment ago may not be there yet. It also
-shows 25 people to a page: they click **Next** until they reach your username. If it
-is still missing after ten minutes, open the share dialog and check that their
-username is under **Current Permissions**.
+every few minutes and shows 25 people to a page: they click **Next** to reach your
+username. If it is still missing after ten minutes, check that their username is
+under **Current Permissions** in the share dialog.
 
 **`cannot open file 'checks.R'`.** The folder in `setwd()` is not the one that holds
 the copy. Your colleague corrects the path.
 
 ## Next
 
-- [Say where your input data came from](https://idss-mesa.github.io/trainings/tutorials/say-where-data-came-from/), which answers
-  the question a colleague most often asks.
-- [Stop sharing a folder](https://idss-mesa.github.io/trainings/tutorials/stop-sharing-a-folder/), when the test is over.
-- Reference: [Managing data, "Share data"](https://idss-mesa.github.io/docs/portal/data/#share-data)
-  and ["Upload, create, move, and delete"](https://idss-mesa.github.io/docs/portal/data/#upload-create-move-and-delete).
+- [Say where your input data came from](https://idss-mesa.github.io/trainings/tutorials/say-where-data-came-from/)
+- [Stop sharing a folder](https://idss-mesa.github.io/trainings/tutorials/stop-sharing-a-folder/)
+- Reference: [Managing data, "Share data"](https://idss-mesa.github.io/docs/portal/data/#share-data).
 - The same task in Python: [Hand your folder to a colleague and have them rerun it](https://idss-mesa.github.io/trainings/tutorials/hand-over-and-rerun/).
 
 *Not yet validated by a person. Drafted with [AI assistance](https://idss-mesa.github.io/trainings/about/ai-disclosure/) on 2026-11-17 from the MESA documentation; step 5 was run in MESA RStudio Geospatial that day (R 4.6.2).*
@@ -14050,6 +14022,19 @@ explains.
 ---8<--- https://idss-mesa.github.io/trainings/log/
 
 # Directory Update Log
+
+## 2026-11-30
+
+* **Update**: Shortened nine tutorials that ran past about 600 words, by cutting
+  repeated explanation and the notes after links under Next. No step, command, or
+  output changed. The nine: the two "Hand your folder to a colleague" tutorials,
+  [Sign in and start an AI agent in a MESA app](tutorials/start-an-ai-agent.md),
+  [Practice data](tutorials/practice-data.md),
+  [Check what an agent may change before you let it](tutorials/check-what-an-agent-may-change.md),
+  [Join two tables and keep the unmatched rows visible](tutorials/join-and-keep-unmatched.md),
+  [Keep a command running in MESA Cloud Shell](tutorials/cloud-shell-keep-running.md),
+  [Keep a log of AI-assisted steps](tutorials/keep-an-ai-log.md), and
+  [Write a README for a data folder, from RStudio](tutorials/r-write-a-readme.md).
 
 ## 2026-11-24
 

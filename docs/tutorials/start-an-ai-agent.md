@@ -50,8 +50,8 @@ at <https://chat.cyverse.ai> under **Course → API Key**.
     It shows your username: press Enter to accept it. Then type your CyVerse password.
 
     You should see: `Verifying against /iplant/home/` and your username, then
-    `Authenticated as` and your username. The agents now act as you, with access to
-    your own files. Without this step they can read public data only.
+    `Authenticated as` and your username. Without this step the agents can read
+    public data only.
 
 3. Connect the language model:
 
@@ -108,11 +108,9 @@ before you signed in, so its tools are still anonymous. Quit the agent, run
 Type `/exit`, run the `source` line in step 3, and start `opencode` again.
 
 **`cyverse-login` stays on `Verifying`, or says `the login test failed`.** The Data
-Store did not answer, which is not always a wrong password, and you are signed out
-again. Do not keep retrying: CyVerse blocks addresses that look like crawlers. Wait a
-few minutes, check <https://status.cyverse.org>, and sign in once more.
-<https://unblockme.cyverse.org> lifts a block on your own computer; it is not yet known
-whether it helps for an app.
+Store did not answer, which is not always a wrong password. Do not keep retrying:
+CyVerse blocks addresses that look like crawlers. Wait a few minutes, check
+<https://status.cyverse.org>, and sign in once more.
 
 ## Next
 
@@ -121,7 +119,6 @@ whether it helps for an app.
   [Keep tokens and passwords out of saved files](keep-secrets-out-of-files.md).
 - Signing in lasts only as long as the app: repeat steps 2 and 3 in each new session.
 - Reference: [AI agents in the MESA apps](https://idss-mesa.github.io/docs/apps/agents/),
-  for the other agents (`claude`, `codex`, `agy`), using your own account with an
-  agent's vendor, and local models on a GPU.
+  for the other agents and for local models.
 
 *Not yet validated by a person in MESA JupyterLab. Drafted with [AI assistance](../about/ai-disclosure.md) on 2026-11-12 from the MESA documentation; all six steps were run in MESA JupyterLab on 2026-11-18.*

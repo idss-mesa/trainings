@@ -177,8 +177,6 @@ since step 1, and the view went with it. Run step 1 again, then repeat the step.
   in pandas.
 - [Bring two units onto one scale before comparing](convert-units-before-comparing.md)
 - Reference: [FROM and JOIN clauses](https://duckdb.org/docs/stable/sql/query_syntax/from)
-  in the DuckDB documentation, and
-  [MESA JupyterLab](https://idss-mesa.github.io/docs/apps/jupyterlab/) for what the app
-  contains.
+  in the DuckDB documentation.
 
 *Not yet validated by a person in MESA JupyterLab. Drafted with [AI assistance](../about/ai-disclosure.md) on 2026-11-15; the code was run there on 2026-11-16 (pandas 3.1.1, DuckDB 2.0.0).*
