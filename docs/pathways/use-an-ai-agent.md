@@ -4,7 +4,7 @@ title: "Use an AI agent and check what it says"
 description: "Test what an AI assistant tells you against the data, then start an agent of your own: 3 tutorials to start with, 20 minutes in all, and more for when you have time."
 tags: [pathway, use-an-ai-agent]
 status: draft
-generated: { by: "gen-pathways/1", at: "2026-11-24T00:00:00Z" }
+generated: { by: "gen-pathways/1", at: "2026-11-30T00:00:00Z" }
 stale_after: "2027-05-12T00:00:00Z"
 sources:
   - id: pathways
@@ -59,6 +59,9 @@ If you have more time:
 - [Keep a log of AI-assisted steps](../tutorials/keep-an-ai-log.md) (5 to 10 minutes)
 - [Read back what an agent ran](../tutorials/read-what-an-agent-ran.md) (5 to 10 minutes)
 - [Ask an agent for a query, then run it yourself](../tutorials/ask-for-a-query-then-run-it.md) (10 minutes)
+- [Ask an agent three questions to learn its limits](../tutorials/ask-an-agent-three-questions.md) (10 minutes)
+- [Treat what an agent reads as data, not instructions](../tutorials/treat-what-an-agent-reads-as-data.md) (10 minutes)
+- [Decide which steps of an analysis to hand to an agent](../tutorials/decide-what-to-hand-to-an-agent.md) (10 to 15 minutes)
 
 ## Ideas and practice
 
