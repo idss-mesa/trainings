@@ -2,6 +2,13 @@
 
 ## 2026-11-30
 
+* **Creation**: Three draft tutorials on judging an AI agent before relying on it:
+  [Ask an agent three questions to learn its limits](tutorials/ask-an-agent-three-questions.md),
+  [Treat what an agent reads as data, not instructions](tutorials/treat-what-an-agent-reads-as-data.md), and
+  [Decide which steps of an analysis to hand to an agent](tutorials/decide-what-to-hand-to-an-agent.md).
+  Each adapts one idea from the University of Arizona AI2S course AI Automation and
+  Agents v2. The first two have not been run in a MESA app; the third is done on
+  paper. No person has followed any of them.
 * **Update**: Shortened nine tutorials that ran past about 600 words, by cutting
   repeated explanation and the notes after links under Next. No step, command, or
   output changed. The nine: the two "Hand your folder to a colleague" tutorials,

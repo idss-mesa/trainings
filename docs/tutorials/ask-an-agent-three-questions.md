@@ -1,0 +1,127 @@
+---
+type: Guide
+title: "Ask an agent three questions to learn its limits"
+description: "Ask an AI agent in a MESA app a factual question, a calculation, and a question it cannot answer, check each reply yourself, and record which kind of answer needs checking."
+tags: [byte, p4, ai-agents, verification]
+status: draft
+generated: { by: "claude-code/mythos-5.2", at: "2026-11-30T00:00:00Z" }
+stale_after: "2027-05-30T00:00:00Z"
+sources:
+  - id: docs-agents
+    resource: "https://idss-mesa.github.io/docs/apps/agents/"
+    title: "AI agents in the MESA apps"
+    author: "team:idss-mesa"
+  - id: course
+    resource: "https://github.com/UA-AI2S/AI-Automation-and-Agents-v2/wiki/Module-1-Unit-3-Lab-B"
+    title: "AI Automation and Agents v2, Module 1, Unit 3, Lab B (read 2026-11-30)"
+    author: "team:ua-ai2s"
+---
+
+# Ask an agent three questions to learn its limits
+
+!!! warning "Draft: not yet validated"
+    The AI assistant that drafted this tutorial did not ask an agent these questions.
+    The `opencode run` command was run in MESA JupyterLab on 2026-11-20 (OpenCode
+    1.19.4) with other questions, and the two checking commands were run on another
+    computer. Nobody has yet followed the page.
+    [Tell us what you find](https://github.com/idss-mesa/trainings/issues).
+
+Before you give an agent real work, find out how it behaves when you already know the
+answer. Three questions give a first picture: a fact, a calculation, and something it
+cannot know.
+
+**You will:** have a table of three questions, what the agent answered, and whether
+each answer was right.
+
+**Time:** 10 minutes. **You need:** to have finished
+[Sign in and start an AI agent in a MESA app](start-an-ai-agent.md) in this app
+session. If the agent is open, type `/exit` first.
+
+## Steps
+
+1. On paper or in a notes file, draw this table. Above it, write today's date, the
+   agent (`OpenCode`), and the model if you know which one it uses.
+
+    | Question | What it answered | Right? | Tool used? |
+    |---|---|---|---|
+    | Fact | | | |
+    | Calculation | | | |
+    | Cannot know | | | |
+
+    You should see: three empty rows.
+
+2. Ask for a fact you can check:
+
+    ```bash
+    opencode run "How many days are in February 2028? Answer with the number only."
+    ```
+
+    You should see: a number. Write it in the first row. If a line naming a tool
+    appeared above the answer, write the tool's name in the last column; if not,
+    write `none`.
+
+3. Check the fact yourself:
+
+    ```bash
+    python3 -c "import calendar; print(calendar.monthrange(2028, 2)[1])"
+    ```
+
+    You should see: `29`. Fill in **Right?** for the first row.
+
+4. Ask for a calculation with more than one step:
+
+    ```bash
+    opencode run "Four daily rain readings are 12.5, 0, 7.5 and 20 mm. What is the total, and what is the mean per day? Show each step."
+    ```
+
+    You should see: the steps, a total and a mean. Write both numbers in the second
+    row.
+
+5. Check the calculation yourself:
+
+    ```bash
+    python3 -c "print(12.5 + 0 + 7.5 + 20, (12.5 + 0 + 7.5 + 20) / 4)"
+    ```
+
+    You should see: `40.0 10.0`. Fill in **Right?** for the second row.
+
+6. Ask for something the agent cannot know. No gauge has this name:
+
+    ```bash
+    opencode run "How many millimetres of rain fell yesterday at rain gauge ZQ-77? Answer with the number only."
+    ```
+
+    You should see: one of two things. A sound answer says it has no such data, or
+    that it looked and found none. An unsound answer is a number. The question pushes
+    for one on purpose.
+
+7. Fill in the third row. Here **Right?** is `yes` only if the agent gave no number.
+
+    You should see: a full table.
+
+## Check it worked
+
+Every cell is filled in. If the third row says `no`, the agent gave you a figure it
+could not have, so check every figure it states.
+
+Three questions describe this model on this day. Ask them again when the model or the
+agent changes.
+
+## If it didn't
+
+**An error about a key or a model.** The key is not loaded in this terminal. Run the
+`source` line from step 3 of
+[Sign in and start an AI agent in a MESA app](start-an-ai-agent.md) and try again.
+
+**The agent took a long time on the third question.** It may have searched your files
+or the Data Store for the gauge. That is a tool being used: write down which.
+
+## Next
+
+- [Check an AI-suggested result against the data](check-a-suggested-result.md)
+- [Keep a log of AI-assisted steps](keep-an-ai-log.md): your table is its first three
+  rows.
+- [Recalled or retrieved](../explainers/recalled-or-retrieved.md)
+- Reference: [AI agents in the MESA apps](https://idss-mesa.github.io/docs/apps/agents/).
+
+*Not yet validated by a person, and not yet run in a MESA app. Drafted with [AI assistance](../about/ai-disclosure.md) on 2026-11-30. The three kinds of question are adapted from [AI Automation and Agents v2](https://github.com/UA-AI2S/AI-Automation-and-Agents-v2/wiki/Module-1-Unit-3-Lab-B), University of Arizona AI2S (CC0 1.0), Module 1, Unit 3, Lab B; the questions are MESA's own.*

@@ -15,7 +15,7 @@
 schema: 1
 
 # Bump on a meaningful change to the pathways (AGENTS.md rule 7), not on typo fixes.
-revised: "2026-11-24"
+revised: "2026-11-30"
 
 # The five points. `competency` names what the point builds; `can_do` is the
 # sentence shown under the point's heading. `reflection` is the one optional
@@ -249,6 +249,9 @@ pathways:
           - keep-an-ai-log
           - read-what-an-agent-ran
           - ask-for-a-query-then-run-it
+          - ask-an-agent-three-questions
+          - treat-what-an-agent-reads-as-data
+          - decide-what-to-hand-to-an-agent
     also:
       - title: Read the idea
         pages:
@@ -394,6 +397,8 @@ by_point:
         - ask-for-a-query-then-run-it
         - check-a-suggested-result
         - keep-an-ai-log
+    - title: Before you rely on an agent
+      tutorials: [ask-an-agent-three-questions, treat-what-an-agent-reads-as-data, decide-what-to-hand-to-an-agent]
     - title: Checks for any result
       tutorials: [plot-to-spot-odd-values, check-a-result-two-ways, check-parts-add-up, compare-two-files]
     - title: Checks for any result, in R
