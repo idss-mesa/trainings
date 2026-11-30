@@ -24,9 +24,9 @@ sources:
     were followed on the live portal. Nobody has yet followed it from start to finish:
     it needs two accounts. [Tell us what you find](https://github.com/idss-mesa/trainings/issues).
 
-You cannot tell from the inside whether your folder holds everything. You know where
-the files are, what to run first, and what the answer should be. The test is to give
-the folder to someone who knows none of that, and to say nothing while they try.
+You know where your files are, what to run first, and what the answer should be, so
+you cannot tell whether your folder holds everything. The test is to give it to
+someone who knows none of that, and to say nothing while they try.
 
 **You will:** know whether a colleague can rerun your notebook, without your help,
 and get your result.
@@ -53,13 +53,11 @@ who can [sign in to the MESA Portal](sign-in.md); and their CyVerse username.
    folder's name, and the sentence "Run the notebook from a fresh start and tell me
    what you get." Keep the result from step 1 to yourself.
 
-    You should see: a message with no instructions in it. Anything else they need
-    should already be in the folder.
+    You should see: a message with no instructions in it.
 
-4. Your colleague opens **Data Browser**, clicks **User Shared**, opens the folder
-   named with your username, and then your folder. They download each file with the
-   download button on its card, and upload the files into a folder of their own
-   under **My Files**.
+4. Your colleague opens **Data Browser**, clicks **User Shared**, then your username,
+   then your folder. They download each file and upload it into a folder of their
+   own under **My Files**.
 
     They should see: the same files in a folder where the header says **Owner**.
 
@@ -86,17 +84,14 @@ before you shared the folder, and did not need to ask you anything.
 ## If it didn't
 
 **Your colleague cannot find your name under User Shared.** That list is refreshed
-every few minutes, so a folder shared a moment ago may not be there yet. It also
-shows 25 people to a page: they click **Next** until they reach your username. If it
-is still missing after ten minutes, open the share dialog and check that their
-username is under **Current Permissions**.
+every few minutes and shows 25 people to a page: they click **Next** to reach your
+username. If it is still missing after ten minutes, check that their username is
+under **Current Permissions** in the share dialog.
 
 ## Next
 
-- [Say where your input data came from](say-where-data-came-from.md), which answers
-  the question a colleague most often asks.
-- [Stop sharing a folder](stop-sharing-a-folder.md), when the test is over.
-- Reference: [Managing data, "Share data"](https://idss-mesa.github.io/docs/portal/data/#share-data)
-  and ["Upload, create, move, and delete"](https://idss-mesa.github.io/docs/portal/data/#upload-create-move-and-delete).
+- [Say where your input data came from](say-where-data-came-from.md)
+- [Stop sharing a folder](stop-sharing-a-folder.md)
+- Reference: [Managing data, "Share data"](https://idss-mesa.github.io/docs/portal/data/#share-data).
 
 *Not yet validated on the live portal. Drafted with [AI assistance](../about/ai-disclosure.md) on 2026-11-15 from the MESA documentation.*

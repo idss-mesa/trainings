@@ -1,5 +1,18 @@
 # Directory Update Log
 
+## 2026-11-30
+
+* **Update**: Shortened nine tutorials that ran past about 600 words, by cutting
+  repeated explanation and the notes after links under Next. No step, command, or
+  output changed. The nine: the two "Hand your folder to a colleague" tutorials,
+  [Sign in and start an AI agent in a MESA app](tutorials/start-an-ai-agent.md),
+  [Practice data](tutorials/practice-data.md),
+  [Check what an agent may change before you let it](tutorials/check-what-an-agent-may-change.md),
+  [Join two tables and keep the unmatched rows visible](tutorials/join-and-keep-unmatched.md),
+  [Keep a command running in MESA Cloud Shell](tutorials/cloud-shell-keep-running.md),
+  [Keep a log of AI-assisted steps](tutorials/keep-an-ai-log.md), and
+  [Write a README for a data folder, from RStudio](tutorials/r-write-a-readme.md).
+
 ## 2026-11-24
 
 * **Creation**: Four draft tutorials for the other tabs of the portal's full metadata

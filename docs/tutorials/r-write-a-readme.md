@@ -113,8 +113,7 @@ stay with the text as you typed it.
   put under **Source**. Its steps name JupyterLab's menus; in RStudio, open
   `README.md` from **File → Open File...** and save with the same disk button.
 - [Record the R and package versions a result depends on](r-record-software-versions.md)
-- [Add metadata to a file or folder](add-metadata.md), which makes the same facts
-  searchable by tools.
+- [Add metadata to a file or folder](add-metadata.md)
 - The same task in JupyterLab: [Write a README for a data folder](write-a-readme.md).
 
 *Not yet validated by a person in MESA RStudio Geospatial. Drafted with [AI assistance](../about/ai-disclosure.md) on 2026-11-17 and followed there once that day (R 4.6.2).*

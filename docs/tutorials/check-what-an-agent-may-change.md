@@ -129,11 +129,9 @@ terminal. Run the `source` line from step 3 of
 ## Next
 
 - Remove the scratch folder: `rm -r ~/work/agent-test`.
-- [When to stop and ask](../explainers/when-to-stop-and-ask.md): which steps should wait
-  for you, whatever the agent's rules allow.
-- [See which tool servers your agent can use](see-an-agents-tools.md): these rules
-  cover the agent's own tools. What a tool server may change in your Data Store is a
-  separate question.
+- [When to stop and ask](../explainers/when-to-stop-and-ask.md)
+- [See which tool servers your agent can use](see-an-agents-tools.md): what a tool
+  server may change in your Data Store is a separate question.
 - [Read back what an agent ran](read-what-an-agent-ran.md)
 - Reference: [AI agents in the MESA apps](https://idss-mesa.github.io/docs/apps/agents/).
 

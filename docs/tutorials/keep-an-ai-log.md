@@ -77,8 +77,8 @@ row uses the answer tested in
     You should see: that the example row passes all four.
 
 5. Add a row each time an assistant helps, at the moment it happens, including the
-   answers you rejected. Under **Tool and model**, write the command you started and
-   the model it used, for example the agent's name and the model name it reports.
+   answers you rejected. Under **Tool and model**, write the agent's name and the
+   model it reports.
 
     You should see: one row for each assisted step, in the order they happened.
 
@@ -102,10 +102,8 @@ from the first. Double-click the cell, make the two lines match, and press
 
 ## Next
 
-- [Check an AI-suggested result against the data](check-a-suggested-result.md), for
-  the check behind the example row.
+- [Check an AI-suggested result against the data](check-a-suggested-result.md)
 - [Sign in and start an AI agent in a MESA app](start-an-ai-agent.md)
-- Reference: [AI agents in the MESA apps](https://idss-mesa.github.io/docs/apps/agents/),
-  for the agents each app includes and how each connects to a model.
+- Reference: [AI agents in the MESA apps](https://idss-mesa.github.io/docs/apps/agents/).
 
 *Not yet validated in MESA JupyterLab. Drafted with [AI assistance](../about/ai-disclosure.md) on 2026-11-15 from the MESA documentation and the JupyterLab documentation.*

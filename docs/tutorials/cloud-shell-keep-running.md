@@ -49,8 +49,7 @@ further along.
 2. Press ++ctrl+b++, let go, then press ++c++.
 
     You should see: an empty terminal with a new prompt, which begins `(geospatial)`.
-    The counter is out of sight, in the first window. This is a second window of the
-    same session.
+    The counter is out of sight, in the first window.
 
 3. List the windows:
 
@@ -113,7 +112,6 @@ the app again, and see
 - Anything the command writes should go under `~/data-store`. The rest of the app is
   deleted when it stops.
 - [Stop an app and find your results](stop-app-find-results.md)
-- Reference: [MESA CLI (Cloud Shell), "First steps"](https://idss-mesa.github.io/docs/apps/cli/#first-steps),
-  for splitting a window in two.
+- Reference: [MESA CLI (Cloud Shell), "First steps"](https://idss-mesa.github.io/docs/apps/cli/#first-steps).
 
 *Not yet validated by a person. Drafted with [AI assistance](../about/ai-disclosure.md) on 2026-11-17 and followed once in the app that day.*

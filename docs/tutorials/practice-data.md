@@ -58,8 +58,8 @@ tutorials show you how to find out where.
 
 **readings.csv** and **readings_august.csv**
 
-The two files have the same columns. The first holds July 2026 and the second August
-2026. The tutorials use `readings.csv` unless they say otherwise.
+The two files have the same columns. The tutorials use `readings.csv` unless they say
+otherwise.
 
 | Column | Meaning |
 | --- | --- |
@@ -75,8 +75,6 @@ The two files have the same columns. The first holds July 2026 and the second Au
 | `gauge_id` | Which gauge |
 | `longitude` | Longitude in decimal degrees, WGS 84; negative is west |
 | `latitude` | Latitude in decimal degrees, WGS 84 |
-
-The coordinates are invented and mark no real instruments.
 
 **observations.csv**
 
@@ -107,8 +105,8 @@ July. The observations cover 10 to 16 July 2026 in local time.
         urlretrieve(base + name, name)
     ```
 
-The five files then appear in `mesa-practice`, beside the notebook. Because the folder is in
-your Data Store, they are still there the next time you start an app.
+The five files then appear in `mesa-practice`, and stay in your Data Store after the
+app stops.
 
 You can also download the files from the links above and upload them with the
 portal's Data Browser; see
