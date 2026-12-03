@@ -2,6 +2,13 @@
 
 ## 2026-12-03
 
+* **Creation**: A draft explainer, [How a language model answers](explainers/how-a-language-model-answers.md),
+  and a draft tutorial,
+  [Send one question to a language model through its API](tutorials/call-a-model-through-its-api.md).
+  The tutorial's commands have not been run in a MESA app; nobody has reviewed either page.
+* **Update**: [Launch MESA JupyterLab with your Data Store mounted](tutorials/launch-jupyterlab.md)
+  now says starting takes from half a minute to about five minutes, after two starts
+  that each took more than three.
 * **Update**: The AI assistant that drafted
   [Ask an agent three questions to learn its limits](tutorials/ask-an-agent-three-questions.md) and
   [Treat what an agent reads as data, not instructions](tutorials/treat-what-an-agent-reads-as-data.md)

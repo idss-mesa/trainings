@@ -225,7 +225,7 @@ title: "New to MESA"
 description: "Sign in, start a notebook, and keep what you make: 3 tutorials to start with, 15 to 25 minutes in all, and more for when you have time."
 tags: [pathway, new-to-mesa]
 status: draft
-generated: { by: "gen-pathways/1", at: "2026-11-30T00:00:00Z" }
+generated: { by: "gen-pathways/1", at: "2026-12-03T00:00:00Z" }
 stale_after: "2027-05-11T00:00:00Z"
 sources:
   - id: pathways
@@ -273,7 +273,7 @@ title: "Get ready for a hands-on session"
 description: "Arrive signed in, with an app that starts and the practice data loaded: 4 tutorials to start with, 20 to 25 minutes in all, and more for when you have time."
 tags: [pathway, get-ready-for-a-session]
 status: draft
-generated: { by: "gen-pathways/1", at: "2026-11-30T00:00:00Z" }
+generated: { by: "gen-pathways/1", at: "2026-12-03T00:00:00Z" }
 stale_after: "2027-05-11T00:00:00Z"
 sources:
   - id: pathways
@@ -359,7 +359,7 @@ title: "Check a dataset before you trust it"
 description: "Find out what a dataset holds and where it is incomplete or doubtful: 5 tutorials to start with, 25 minutes in all, and more for when you have time."
 tags: [pathway, check-a-dataset]
 status: draft
-generated: { by: "gen-pathways/1", at: "2026-11-30T00:00:00Z" }
+generated: { by: "gen-pathways/1", at: "2026-12-03T00:00:00Z" }
 stale_after: "2027-05-12T00:00:00Z"
 sources:
   - id: pathways
@@ -433,7 +433,7 @@ title: "Work in R"
 description: "Load the practice data in MESA RStudio Geospatial and check its flags: 2 tutorials to start with, 10 to 15 minutes in all, and more for when you have time."
 tags: [pathway, work-in-r]
 status: draft
-generated: { by: "gen-pathways/1", at: "2026-11-30T00:00:00Z" }
+generated: { by: "gen-pathways/1", at: "2026-12-03T00:00:00Z" }
 stale_after: "2027-05-13T00:00:00Z"
 sources:
   - id: pathways
@@ -517,7 +517,7 @@ title: "Use an AI agent and check what it says"
 description: "Test what an AI assistant tells you against the data, then start an agent of your own: 3 tutorials to start with, 20 minutes in all, and more for when you have time."
 tags: [pathway, use-an-ai-agent]
 status: draft
-generated: { by: "gen-pathways/1", at: "2026-11-30T00:00:00Z" }
+generated: { by: "gen-pathways/1", at: "2026-12-03T00:00:00Z" }
 stale_after: "2027-05-12T00:00:00Z"
 sources:
   - id: pathways
@@ -575,6 +575,7 @@ If you have more time:
 - [Ask an agent three questions to learn its limits](https://idss-mesa.github.io/trainings/tutorials/ask-an-agent-three-questions/) (10 minutes)
 - [Treat what an agent reads as data, not instructions](https://idss-mesa.github.io/trainings/tutorials/treat-what-an-agent-reads-as-data/) (15 minutes)
 - [Decide which steps of an analysis to hand to an agent](https://idss-mesa.github.io/trainings/tutorials/decide-what-to-hand-to-an-agent/) (10 to 15 minutes)
+- [Send one question to a language model through its API](https://idss-mesa.github.io/trainings/tutorials/call-a-model-through-its-api/) (10 minutes)
 
 ## Ideas and practice
 
@@ -582,6 +583,7 @@ Pages that are not tutorials: an idea to read, or a run to judge. They do not co
 
 **Read the idea**
 
+- [How a language model answers](https://idss-mesa.github.io/trainings/explainers/how-a-language-model-answers/)
 - [What an agent is, and is not](https://idss-mesa.github.io/trainings/explainers/what-an-agent-is/)
 - [How an agent reaches data: tools and MCP](https://idss-mesa.github.io/trainings/explainers/tools-and-mcp/)
 - [Recalled or retrieved](https://idss-mesa.github.io/trainings/explainers/recalled-or-retrieved/)
@@ -611,7 +613,7 @@ title: "Leave work others can rerun"
 description: "Describe your work and leave a notebook that someone else can run again: 2 tutorials to start with, 15 to 20 minutes in all, and more for when you have time."
 tags: [pathway, leave-work-others-can-rerun]
 status: draft
-generated: { by: "gen-pathways/1", at: "2026-11-30T00:00:00Z" }
+generated: { by: "gen-pathways/1", at: "2026-12-03T00:00:00Z" }
 stale_after: "2027-05-12T00:00:00Z"
 sources:
   - id: pathways
@@ -684,7 +686,7 @@ title: "Every tutorial, by pathway point"
 description: "Every MESA tutorial under the five points of the learning pathway, from finding your way around to sharing work others can rerun, with the time each takes."
 tags: [pathway, tutorials, getting-started]
 status: draft
-generated: { by: "gen-pathways/1", at: "2026-11-30T00:00:00Z" }
+generated: { by: "gen-pathways/1", at: "2026-12-03T00:00:00Z" }
 stale_after: "2027-05-11T00:00:00Z"
 sources:
   - id: pathways
@@ -826,7 +828,7 @@ You can ask questions across files and tables, and show that combining them did 
 
 ## 4. Explore and verify
 
-*Explore with AI and verify.* You can work with an AI assistant and test what it tells you against the data. 18 tutorials, 170 to 185 minutes in all.
+*Explore with AI and verify.* You can work with an AI assistant and test what it tells you against the data. 19 tutorials, 180 to 195 minutes in all.
 
 1. [Sign in and start an AI agent in a MESA app](https://idss-mesa.github.io/trainings/tutorials/start-an-ai-agent/) (10 minutes)
 2. [See which tool servers your agent can use](https://idss-mesa.github.io/trainings/tutorials/see-an-agents-tools/) (5 minutes)
@@ -841,6 +843,7 @@ You can ask questions across files and tables, and show that combining them did 
 1. [Ask an agent three questions to learn its limits](https://idss-mesa.github.io/trainings/tutorials/ask-an-agent-three-questions/) (10 minutes)
 2. [Treat what an agent reads as data, not instructions](https://idss-mesa.github.io/trainings/tutorials/treat-what-an-agent-reads-as-data/) (15 minutes)
 3. [Decide which steps of an analysis to hand to an agent](https://idss-mesa.github.io/trainings/tutorials/decide-what-to-hand-to-an-agent/) (10 to 15 minutes)
+4. [Send one question to a language model through its API](https://idss-mesa.github.io/trainings/tutorials/call-a-model-through-its-api/) (10 minutes)
 
 ### Checks for any result
 
@@ -895,7 +898,7 @@ title: "Self-checks"
 description: "Short questions for checking yourself after a tutorial, each with its answer, the likely slips, and how the answer is confirmed against the practice data."
 tags: [pathway, self-check, practice-data]
 status: draft
-generated: { by: "gen-pathways/1", at: "2026-11-30T00:00:00Z" }
+generated: { by: "gen-pathways/1", at: "2026-12-03T00:00:00Z" }
 stale_after: "2027-05-11T00:00:00Z"
 sources:
   - id: pathways
@@ -1659,7 +1662,8 @@ files available inside it.
     You should see: a new browser tab with a launch page that steps through
     **Submitting**, **Queued**, **Container Starting**, **Initializing**, and **Running**.
 
-3. Wait. Starting usually takes half a minute to three minutes.
+3. Wait. Starting takes from half a minute to about five minutes; two starts on
+   2026-12-03 each took more than three.
 
     You should see: the launch page replaced by JupyterLab, with a file browser on the
     left and a **Launcher** tab in the middle. The first time, a small box at the bottom
@@ -8351,6 +8355,136 @@ others.
 
 *Not yet validated by a person in MESA JupyterLab. Drafted with [AI assistance](https://idss-mesa.github.io/trainings/about/ai-disclosure/) on 2026-11-19; steps 1 to 3 were run in MESA JupyterLab that day.*
 
+---8<--- https://idss-mesa.github.io/trainings/tutorials/call-a-model-through-its-api/
+
+---
+type: Guide
+title: "Send one question to a language model through its API"
+description: "From a terminal in a MESA app, send one question to a CyVerse AI Verde model with curl, find the answer and the token counts in the reply, and see that a second call remembers nothing of the first."
+tags: [byte, p4, ai-agents, api, credentials]
+status: draft
+generated: { by: "claude-code/mythos-5.2", at: "2026-12-03T00:00:00Z" }
+stale_after: "2027-06-03T00:00:00Z"
+sources:
+  - id: docs-agents
+    resource: "https://idss-mesa.github.io/docs/apps/agents/"
+    title: "AI agents in the MESA apps"
+    author: "team:idss-mesa"
+  - id: setup
+    resource: "https://github.com/idss-mesa/jupyterlab/blob/main/latest/configs/aiverde-setup.sh"
+    title: "aiverde-setup, the script that saves the AI Verde settings in a MESA app"
+    author: "team:idss-mesa"
+  - id: api
+    resource: "https://platform.openai.com/docs/api-reference/chat"
+    title: "Chat completions (OpenAI API reference)"
+    author: "team:openai"
+---
+
+# Send one question to a language model through its API
+
+!!! warning "Draft: not yet validated"
+    Nobody has yet run these commands in a MESA app. The address and the variable
+    names come from the MESA setup script. The reply in step 4 is described from the
+    format the service follows, not from a reply seen. The first error under
+    **If it didn't** was seen on 2026-12-03.
+    [Tell us what you find](https://github.com/idss-mesa/trainings/issues).
+
+An agent talks to its language model through an API: it sends text to a web address
+and gets text back. Sending one request yourself shows what goes in and what comes out.
+
+**You will:** have one reply from a model, and know where in it to find the answer,
+the model's name, and the token counts.
+
+**Time:** 10 minutes. **You need:** steps 1 and 3 of
+[Sign in and start an AI agent in a MESA app](https://idss-mesa.github.io/trainings/tutorials/start-an-ai-agent/) done in this app
+session. If you set up your key in this terminal, load it first:
+`source ~/.config/aiverde/env`.
+
+## Steps
+
+1. In the terminal, make a scratch folder, then check that the settings are loaded:
+
+    ```bash
+    mkdir -p ~/work/api-test && cd ~/work/api-test
+    echo "${OPENAI_API_KEY:+key loaded}" "$OPENAI_BASE_URL" "$AIVERDE_DEFAULT_MODEL"
+    ```
+
+    You should see: `key loaded`, an address ending in `/v1`, and a model's name. The
+    first part prints those two words and not the key. Never print the key itself.
+
+2. Ask the service which models your key may use:
+
+    ```bash
+    curl -s "$OPENAI_BASE_URL/models" -H "Authorization: Bearer $OPENAI_API_KEY" | python3 -m json.tool | grep '"id"'
+    ```
+
+    You should see: one line for each model.
+
+3. Write the request to a file. Paste all eight lines at once and press Enter:
+
+    ```bash
+    cat > ask.json <<EOF
+    {
+      "model": "$AIVERDE_DEFAULT_MODEL",
+      "messages": [
+        {"role": "user", "content": "How many days are in February 2028? Answer with the number only."}
+      ]
+    }
+    EOF
+    ```
+
+    You should see: the prompt return. Run `cat ask.json`: the model's name is filled
+    in, and the file holds no key.
+
+4. Send it:
+
+    ```bash
+    curl -s "$OPENAI_BASE_URL/chat/completions" -H "Authorization: Bearer $OPENAI_API_KEY" -H "Content-Type: application/json" -d @ask.json | python3 -m json.tool
+    ```
+
+    You should see: a block of JSON. Find three parts in it:
+
+    - `choices`, then `message`, then `content`: the answer, `29`.
+    - `model`: the model that answered.
+    - `usage`: `prompt_tokens` for what you sent and `completion_tokens` for what
+      came back.
+
+5. Change the question and send again:
+
+    ```bash
+    sed 's/How many days.*only\./What did I just ask you?/' ask.json > ask2.json
+    curl -s "$OPENAI_BASE_URL/chat/completions" -H "Authorization: Bearer $OPENAI_API_KEY" -H "Content-Type: application/json" -d @ask2.json | python3 -m json.tool
+    ```
+
+    You should see: a `content` that cannot name February. This call carried one
+    message, and the model has nothing else.
+
+## Check it worked
+
+You can point to the answer, the model, and the two token counts in the first reply,
+and the second reply shows no memory of the first. A chat or an agent seems to
+remember only because it sends the earlier messages again with each call.
+
+## If it didn't
+
+**`Authentication Error, No api key passed in.`** The settings are not loaded in this
+terminal. Run `source ~/.config/aiverde/env` and start again from step 1.
+
+**Step 1 prints an empty line.** The same cause, or `aiverde-setup` has not been run
+in this app session.
+
+**An error that names the model.** Your key may not use the saved model. Put a name
+from step 2 in `ask.json` in its place.
+
+## Next
+
+- Remove the scratch folder: `cd ~ && rm -r ~/work/api-test`.
+- [How a language model answers](https://idss-mesa.github.io/trainings/explainers/how-a-language-model-answers/)
+- [Keep tokens and passwords out of saved files](https://idss-mesa.github.io/trainings/tutorials/keep-secrets-out-of-files/)
+- Reference: [AI agents in the MESA apps](https://idss-mesa.github.io/docs/apps/agents/).
+
+*Not yet validated in a MESA app. Drafted with [AI assistance](https://idss-mesa.github.io/trainings/about/ai-disclosure/) on 2026-12-03 from the MESA documentation and the MESA setup script.*
+
 ---8<--- https://idss-mesa.github.io/trainings/tutorials/check-what-an-agent-may-change/
 
 ---
@@ -12646,6 +12780,98 @@ follow. It lives under `docs/explainers/`, has `type: Explainer` and the tag
 [^quickbytes]: https://idss-mesa.github.io/trainings/UNM CARC QuickBytes, <https://github.com/UNM-CARC/QuickBytes>.
 [^docs-agents]: https://idss-mesa.github.io/trainings/Agent guide, MESA documentation, <https://github.com/idss-mesa/docs/blob/main/AGENTS.md>.
 
+---8<--- https://idss-mesa.github.io/trainings/explainers/how-a-language-model-answers/
+
+---
+type: Explainer
+title: "How a language model answers"
+description: "A language model continues the text it is sent, one piece at a time; it sees nothing but that text, keeps nothing afterwards, and may answer the same question differently twice."
+tags: [explainer, ai-agents, verification, p4]
+status: draft
+generated: { by: "claude-code/mythos-5.2", at: "2026-12-03T00:00:00Z" }
+stale_after: "2027-06-03T00:00:00Z"
+sources:
+  - id: course
+    resource: "https://github.com/UA-AI2S/AI-Automation-and-Agents-v2/wiki/Module-3:-Foundational-Concepts"
+    title: "AI Automation and Agents v2, Module 3: Foundational Concepts (read 2026-11-30)"
+    author: "team:ua-ai2s"
+  - id: api
+    resource: "https://platform.openai.com/docs/api-reference/chat"
+    title: "Chat completions (OpenAI API reference)"
+    author: "team:openai"
+  - id: docs-agents
+    resource: "https://idss-mesa.github.io/docs/apps/agents/"
+    title: "AI agents in the MESA apps"
+    author: "team:idss-mesa"
+---
+
+# How a language model answers
+
+!!! warning "Draft: not yet reviewed"
+    This explainer was drafted with an AI assistant. Nobody has yet read it against
+    its sources.
+    [Tell us what you find](https://github.com/idss-mesa/trainings/issues).
+
+## The idea in one sentence
+
+A language model continues the text it is sent, one piece at a time: it sees nothing
+but that text, and it keeps nothing afterwards.
+
+## Why it matters for your result
+
+A model writes what is likely to come next, which is not the same as what is true. It
+writes a wrong figure in the same voice as a right one. Knowing what the model had in
+front of it tells you which of its answers could be right at all.
+
+## How it works
+
+| Term | What it means | What follows for you |
+|---|---|---|
+| Token | A piece of text, often a word or part of one. The model reads and writes in tokens[^api]. | Limits and costs are counted in tokens, not words. |
+| Context window | All the text the model has for one answer: instructions, your question, and anything a tool returned. It has a fixed size[^course]. | What is not in the window does not exist for the model. A long session can push early text out. |
+| One call at a time | Each call sees only the messages sent with it[^course]. A chat seems to remember because the program sends the earlier turns again. | A new session starts with nothing. |
+| Sampling | Each next token is drawn from the likely ones, with some chance in the draw[^api]. | The same question can get different answers. |
+| Training | What the model knows of the world was fixed when it was trained. | It knows nothing recent, and nothing of your files, unless that text is put in the window. |
+
+## What it looks like in MESA
+
+The agents in the MESA apps send your question to a model you connect yourself[^docs-agents].
+Three things you can see there:
+
+- `opencode run` names the model on its first line, such as `js2/gpt-oss-120b`.
+- A reply from the model's API counts the tokens that went in and came out. See
+  [Send one question to a language model through its API](https://idss-mesa.github.io/trainings/tutorials/call-a-model-through-its-api/).
+- On 2026-12-03 the same question, asked twice of the same model in the same folder,
+  led once to a web search and once to a file being written. See
+  [Treat what an agent reads as data, not instructions](https://idss-mesa.github.io/trainings/tutorials/treat-what-an-agent-reads-as-data/).
+
+## A common mistake
+
+Asking the model how it got an answer and taking the reply as a record. The reply is
+more likely text. The record is the list of calls: see
+[Reading what an agent did](https://idss-mesa.github.io/trainings/explainers/reading-what-an-agent-did/).
+
+## Check your understanding
+
+On Monday an agent totals G03's rainfall for you. On Tuesday you start the app again
+and ask, "Is that total still right?" What does the model have to go on?
+
+??? success "Answer"
+    **Only Tuesday's sentence.** Monday's question and answer were in Monday's context
+    window, and a new session starts empty. The model does not know which total you
+    mean. Give it the figure and the file, or ask for the total again.
+
+## Next
+
+- [Recalled or retrieved](https://idss-mesa.github.io/trainings/explainers/recalled-or-retrieved/)
+- [Ask an agent three questions to learn its limits](https://idss-mesa.github.io/trainings/tutorials/ask-an-agent-three-questions/)
+
+*Drafted with [AI assistance](https://idss-mesa.github.io/trainings/about/ai-disclosure/) on 2026-12-03. No person has yet reviewed this page. The rows on the context window and on one call at a time are adapted from [AI Automation and Agents v2](https://github.com/UA-AI2S/AI-Automation-and-Agents-v2/wiki/Module-3:-Foundational-Concepts), University of Arizona AI2S (CC0 1.0), Module 3; the wording and the example are MESA's own.*
+
+[^course]: https://idss-mesa.github.io/trainings/explainers/AI Automation and Agents v2, Module 3: Foundational Concepts, <https://github.com/UA-AI2S/AI-Automation-and-Agents-v2/wiki/Module-3:-Foundational-Concepts>.
+[^api]: https://idss-mesa.github.io/trainings/explainers/Chat completions, OpenAI API reference, <https://platform.openai.com/docs/api-reference/chat>.
+[^docs-agents]: https://idss-mesa.github.io/trainings/explainers/AI agents in the MESA apps, <https://idss-mesa.github.io/docs/apps/agents/>.
+
 ---8<--- https://idss-mesa.github.io/trainings/explainers/what-an-agent-is/
 
 ---
@@ -14435,6 +14661,13 @@ explains.
 
 ## 2026-12-03
 
+* **Creation**: A draft explainer, [How a language model answers](explainers/how-a-language-model-answers.md),
+  and a draft tutorial,
+  [Send one question to a language model through its API](tutorials/call-a-model-through-its-api.md).
+  The tutorial's commands have not been run in a MESA app; nobody has reviewed either page.
+* **Update**: [Launch MESA JupyterLab with your Data Store mounted](tutorials/launch-jupyterlab.md)
+  now says starting takes from half a minute to about five minutes, after two starts
+  that each took more than three.
 * **Update**: The AI assistant that drafted
   [Ask an agent three questions to learn its limits](tutorials/ask-an-agent-three-questions.md) and
   [Treat what an agent reads as data, not instructions](tutorials/treat-what-an-agent-reads-as-data.md)

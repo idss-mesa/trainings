@@ -131,6 +131,7 @@ nav = [
       { "4. Explore and verify" = [
           { "Start an AI agent" = "tutorials/start-an-ai-agent.md" },
           { "See an agent's tool servers" = "tutorials/see-an-agents-tools.md" },
+          { "Send a question through the API" = "tutorials/call-a-model-through-its-api.md" },
           { "Check what an agent may change" = "tutorials/check-what-an-agent-may-change.md" },
           { "Read what an agent ran" = "tutorials/read-what-an-agent-ran.md" },
           { "Ask for a query, then run it" = "tutorials/ask-for-a-query-then-run-it.md" },
@@ -179,6 +180,7 @@ nav = [
   ] },
   { "Explainers" = [
       "explainers/index.md",
+      { "How a language model answers" = "explainers/how-a-language-model-answers.md" },
       { "What an agent is" = "explainers/what-an-agent-is.md" },
       { "Tools and MCP" = "explainers/tools-and-mcp.md" },
       { "Recalled or retrieved" = "explainers/recalled-or-retrieved.md" },

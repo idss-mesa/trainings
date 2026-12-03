@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "revised": "2026-11-30",
+ "revised": "2026-12-03",
  "points": {
   "p1": {
    "title": "Orient and navigate",
@@ -561,7 +561,8 @@
       "ask-for-a-query-then-run-it",
       "ask-an-agent-three-questions",
       "treat-what-an-agent-reads-as-data",
-      "decide-what-to-hand-to-an-agent"
+      "decide-what-to-hand-to-an-agent",
+      "call-a-model-through-its-api"
      ]
     }
    ],
@@ -569,6 +570,7 @@
     {
      "title": "Read the idea",
      "pages": [
+      "explainers/how-a-language-model-answers",
       "explainers/what-an-agent-is",
       "explainers/tools-and-mcp",
       "explainers/recalled-or-retrieved",
@@ -826,7 +828,8 @@
     "tutorials": [
      "ask-an-agent-three-questions",
      "treat-what-an-agent-reads-as-data",
-     "decide-what-to-hand-to-an-agent"
+     "decide-what-to-hand-to-an-agent",
+     "call-a-model-through-its-api"
     ]
    },
    {
@@ -939,6 +942,20 @@
    "stale_after": "2027-05-13T00:00:00Z",
    "builds_on": [
     "sign-in"
+   ]
+  },
+  "call-a-model-through-its-api": {
+   "title": "Send one question to a language model through its API",
+   "description": "From a terminal in a MESA app, send one question to a CyVerse AI Verde model with curl, find the answer and the token counts in the reply, and see that a second call remembers nothing of the first.",
+   "outcome": "have one reply from a model, and know where in it to find the answer, the model's name, and the token counts.",
+   "point": "p4",
+   "min": 10,
+   "max": 10,
+   "status": "draft",
+   "revised": "2026-12-03T00:00:00Z",
+   "stale_after": "2027-06-03T00:00:00Z",
+   "builds_on": [
+    "start-an-ai-agent"
    ]
   },
   "check-a-result-two-ways": {
