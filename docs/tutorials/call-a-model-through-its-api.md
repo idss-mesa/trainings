@@ -24,10 +24,10 @@ sources:
 # Send one question to a language model through its API
 
 !!! warning "Draft: not yet validated"
-    Nobody has yet run these commands in a MESA app. The address and the variable
-    names come from the MESA setup script. The reply in step 4 is described from the
-    format the service follows, not from a reply seen. The first error under
-    **If it didn't** was seen on 2026-12-03.
+    The AI assistant that drafted this tutorial ran every command in MESA JupyterLab on
+    2026-12-03 (model `js2/muse-glimmer`) and saw the results described. It sent each
+    request once; another model, or another try, may answer in other words. No person
+    has yet followed the page.
     [Tell us what you find](https://github.com/idss-mesa/trainings/issues).
 
 An agent talks to its language model through an API: it sends text to a web address
@@ -59,7 +59,7 @@ session. If you set up your key in this terminal, load it first:
     curl -s "$OPENAI_BASE_URL/models" -H "Authorization: Bearer $OPENAI_API_KEY" | python3 -m json.tool | grep '"id"'
     ```
 
-    You should see: one line for each model.
+    You should see: one line for each model; here, 14.
 
 3. Write the request to a file. Paste all eight lines at once and press Enter:
 
@@ -88,7 +88,10 @@ session. If you set up your key in this terminal, load it first:
     - `choices`, then `message`, then `content`: the answer, `29`.
     - `model`: the model that answered.
     - `usage`: `prompt_tokens` for what you sent and `completion_tokens` for what
-      came back.
+      came back; here, 72 and 161.
+
+    This model also returned `reasoning_content`, the text it wrote on the way to
+    the answer. Those words are counted too, which is why `29` cost 161 tokens.
 
 5. Change the question and send again:
 
@@ -97,8 +100,9 @@ session. If you set up your key in this terminal, load it first:
     curl -s "$OPENAI_BASE_URL/chat/completions" -H "Authorization: Bearer $OPENAI_API_KEY" -H "Content-Type: application/json" -d @ask2.json | python3 -m json.tool
     ```
 
-    You should see: a `content` that cannot name February. This call carried one
-    message, and the model has nothing else.
+    You should see: a `content` that cannot name February. Here it quoted the new
+    question back and said there was no earlier one. This call carried one message,
+    and the model has nothing else.
 
 ## Check it worked
 
@@ -124,4 +128,4 @@ from step 2 in `ask.json` in its place.
 - [Keep tokens and passwords out of saved files](keep-secrets-out-of-files.md)
 - Reference: [AI agents in the MESA apps](https://idss-mesa.github.io/docs/apps/agents/).
 
-*Not yet validated in a MESA app. Drafted with [AI assistance](../about/ai-disclosure.md) on 2026-12-03 from the MESA documentation and the MESA setup script.*
+*Not yet validated by a person. Drafted with [AI assistance](../about/ai-disclosure.md) on 2026-12-03; every command was run in MESA JupyterLab that day.*
