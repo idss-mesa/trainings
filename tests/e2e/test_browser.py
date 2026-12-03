@@ -129,7 +129,7 @@ class Browser(unittest.TestCase):
         page.goto(self.base + "tutorials/")
         page.locator(".mesa-stage").first.wait_for()
         self.assertEqual(page.locator(".mesa-stage").count(), 5)
-        self.assertEqual(page.locator(".mesa-stop").count(), 95)
+        self.assertEqual(page.locator(".mesa-stop").count(), 96)
         visible = page.locator(".mesa-stage >> nth=0").locator(".mesa-stop:visible").count()
         self.assertLessEqual(visible, 7)
         self.shot(page, "04-all-tutorials")
@@ -609,7 +609,7 @@ class Browser(unittest.TestCase):
         context.close()
 
     def test_section_pages_are_cards_and_plain_lists_without_scripts(self):
-        sections = [("explainers/", 5), ("trace-cards/", 7), ("about/", 4)]
+        sections = [("explainers/", 6), ("trace-cards/", 7), ("about/", 4)]
         context = self.chromium.new_context()
         page = context.new_page()
         for path, count in sections:
