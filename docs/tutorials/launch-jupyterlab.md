@@ -45,7 +45,8 @@ files available inside it.
     You should see: a new browser tab with a launch page that steps through
     **Submitting**, **Queued**, **Container Starting**, **Initializing**, and **Running**.
 
-3. Wait. Starting usually takes half a minute to three minutes.
+3. Wait. Starting takes from half a minute to about five minutes; two starts on
+   2026-12-03 each took more than three.
 
     You should see: the launch page replaced by JupyterLab, with a file browser on the
     left and a **Launcher** tab in the middle. The first time, a small box at the bottom
