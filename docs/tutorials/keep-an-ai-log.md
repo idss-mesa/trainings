@@ -24,8 +24,9 @@ sources:
 # Keep a log of AI-assisted steps
 
 !!! warning "Draft: not yet validated"
-    Nobody has yet followed this tutorial in MESA JupyterLab, so a key or a menu name
-    may differ there. [Tell us what you find](https://github.com/idss-mesa/trainings/issues).
+    The AI assistant that drafted this tutorial followed its steps in MESA JupyterLab
+    on 2026-12-03 and saw what is described. No person has yet followed it.
+    [Tell us what you find](https://github.com/idss-mesa/trainings/issues).
 
 An answer from an AI assistant that went into your work unrecorded cannot be checked
 later, by you or by anyone else. A log made as you go costs a minute a row, and it is
@@ -42,9 +43,10 @@ row uses the answer tested in
 ## Steps
 
 1. Click the last cell of the notebook, press ++esc++, then ++b++ to add a cell below
-   it, then ++m++ to make it a Markdown cell.
+   it, then ++m++ to make it a Markdown cell. Press ++enter++ to type in it.
 
-    You should see: an empty cell at the end, with no `[ ]:` beside it.
+    You should see: an empty cell at the end, with no `[ ]:` beside it, and a cursor
+    in it.
 
 2. Type the heading and the top of the table:
 
@@ -55,7 +57,8 @@ row uses the answer tested in
     |---|---|---|---|---|---|---|
     ```
 
-    You should see: after ++shift+enter++, the heading and one row of column titles.
+    You should see: after ++shift+enter++, the heading and one row of column titles,
+    and a new empty cell below, which you can leave.
 
 3. Double-click the cell to edit it again, and add one row under the table for the
    example answer:
@@ -106,4 +109,4 @@ from the first. Double-click the cell, make the two lines match, and press
 - [Sign in and start an AI agent in a MESA app](start-an-ai-agent.md)
 - Reference: [AI agents in the MESA apps](https://idss-mesa.github.io/docs/apps/agents/).
 
-*Not yet validated in MESA JupyterLab. Drafted with [AI assistance](../about/ai-disclosure.md) on 2026-11-15 from the MESA documentation and the JupyterLab documentation.*
+*Not yet validated by a person. Drafted with [AI assistance](../about/ai-disclosure.md) on 2026-11-15 and followed in MESA JupyterLab on 2026-12-03.*

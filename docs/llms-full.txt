@@ -9462,8 +9462,9 @@ sources:
 # Keep a log of AI-assisted steps
 
 !!! warning "Draft: not yet validated"
-    Nobody has yet followed this tutorial in MESA JupyterLab, so a key or a menu name
-    may differ there. [Tell us what you find](https://github.com/idss-mesa/trainings/issues).
+    The AI assistant that drafted this tutorial followed its steps in MESA JupyterLab
+    on 2026-12-03 and saw what is described. No person has yet followed it.
+    [Tell us what you find](https://github.com/idss-mesa/trainings/issues).
 
 An answer from an AI assistant that went into your work unrecorded cannot be checked
 later, by you or by anyone else. A log made as you go costs a minute a row, and it is
@@ -9480,9 +9481,10 @@ row uses the answer tested in
 ## Steps
 
 1. Click the last cell of the notebook, press ++esc++, then ++b++ to add a cell below
-   it, then ++m++ to make it a Markdown cell.
+   it, then ++m++ to make it a Markdown cell. Press ++enter++ to type in it.
 
-    You should see: an empty cell at the end, with no `[ ]:` beside it.
+    You should see: an empty cell at the end, with no `[ ]:` beside it, and a cursor
+    in it.
 
 2. Type the heading and the top of the table:
 
@@ -9493,7 +9495,8 @@ row uses the answer tested in
     |---|---|---|---|---|---|---|
     ```
 
-    You should see: after ++shift+enter++, the heading and one row of column titles.
+    You should see: after ++shift+enter++, the heading and one row of column titles,
+    and a new empty cell below, which you can leave.
 
 3. Double-click the cell to edit it again, and add one row under the table for the
    example answer:
@@ -9544,7 +9547,7 @@ from the first. Double-click the cell, make the two lines match, and press
 - [Sign in and start an AI agent in a MESA app](https://idss-mesa.github.io/trainings/tutorials/start-an-ai-agent/)
 - Reference: [AI agents in the MESA apps](https://idss-mesa.github.io/docs/apps/agents/).
 
-*Not yet validated in MESA JupyterLab. Drafted with [AI assistance](https://idss-mesa.github.io/trainings/about/ai-disclosure/) on 2026-11-15 from the MESA documentation and the JupyterLab documentation.*
+*Not yet validated by a person. Drafted with [AI assistance](https://idss-mesa.github.io/trainings/about/ai-disclosure/) on 2026-11-15 and followed in MESA JupyterLab on 2026-12-03.*
 
 ---8<--- https://idss-mesa.github.io/trainings/tutorials/plot-to-spot-odd-values/
 
@@ -11657,8 +11660,9 @@ sources:
 # Say where your input data came from
 
 !!! warning "Draft: not yet validated"
-    Nobody has yet followed this tutorial in MESA JupyterLab, so a menu name may differ
-    there. [Tell us what you find](https://github.com/idss-mesa/trainings/issues).
+    The AI assistant that drafted this tutorial followed its steps in MESA JupyterLab
+    on 2026-12-03 and saw what is described. No person has yet followed it.
+    [Tell us what you find](https://github.com/idss-mesa/trainings/issues).
 
 A result can be repeated only by someone who can get the same data. A link alone is
 not enough: the page behind it changes, and it does not say whether the data may be
@@ -11691,7 +11695,9 @@ from, when you got it, which version it is, and what its license allows.
     - Changed since: nothing
     ```
 
-    You should see: six lines, each starting with what it records.
+    You should see: six lines, each starting with what it records. If you type them,
+    the editor starts each new line with `- ` for you; press Enter on an empty `- ` to
+    end the list.
 
 3. Correct **Retrieved** to the day you copied the files, not today's date, and say
    how you got them: a download cell, a command, or an upload from your computer.
@@ -11734,7 +11740,7 @@ folder.
 - [Hand your folder to a colleague and have them rerun it](https://idss-mesa.github.io/trainings/tutorials/hand-over-and-rerun/)
 - Reference: [MESA JupyterLab](https://idss-mesa.github.io/docs/apps/jupyterlab/).
 
-*Not yet validated in MESA JupyterLab. Drafted with [AI assistance](https://idss-mesa.github.io/trainings/about/ai-disclosure/) on 2026-11-15 from the MESA documentation and the JupyterLab documentation.*
+*Not yet validated by a person. Drafted with [AI assistance](https://idss-mesa.github.io/trainings/about/ai-disclosure/) on 2026-11-15 and followed in MESA JupyterLab on 2026-12-03.*
 
 ---8<--- https://idss-mesa.github.io/trainings/tutorials/state-what-ai-did/
 
@@ -11760,8 +11766,9 @@ sources:
 # State what AI did in your analysis
 
 !!! warning "Draft: not yet validated"
-    Nobody has yet followed this tutorial in MESA JupyterLab, so a menu name may differ
-    there. [Tell us what you find](https://github.com/idss-mesa/trainings/issues).
+    The AI assistant that drafted this tutorial followed its steps in MESA JupyterLab
+    on 2026-12-03 and saw what is described. No person has yet followed it.
+    [Tell us what you find](https://github.com/idss-mesa/trainings/issues).
 
 A reader of your result cannot tell which parts an AI assistant wrote unless you say
 so. "AI was used" tells them nothing they can check. A short section that names the
@@ -11781,7 +11788,8 @@ an assistant helped with.
 
     You should see: the README's text in an editor tab.
 
-2. Above `## Contact`, add a heading and one line for each tool you used:
+2. Click the blank line above `## Contact` and press Enter to make room. There, add a
+   heading and one line for each tool you used:
 
     ```markdown
     ## AI assistance
@@ -11791,6 +11799,8 @@ an assistant helped with.
     ```
 
     You should see: the tool's own name and the model name it reported, not "an AI".
+    Leave a blank line before `## Contact`: typed straight in front of it, the editor
+    turns that heading into a list item.
 
 3. Under it, list every step the assistant helped with, one line each. Say what you
    asked for and what you did with the answer:
@@ -11843,7 +11853,7 @@ tidy list from memory as if it were complete. Then start a log for what comes ne
 - If no assistant helped, say that too: `## AI assistance` followed by `None`.
 - Reference: [MESA JupyterLab](https://idss-mesa.github.io/docs/apps/jupyterlab/).
 
-*Not yet validated in MESA JupyterLab. Drafted with [AI assistance](https://idss-mesa.github.io/trainings/about/ai-disclosure/) on 2026-11-18 from the MESA documentation and the JupyterLab documentation.*
+*Not yet validated by a person. Drafted with [AI assistance](https://idss-mesa.github.io/trainings/about/ai-disclosure/) on 2026-11-18 and followed in MESA JupyterLab on 2026-12-03.*
 
 ---8<--- https://idss-mesa.github.io/trainings/tutorials/hand-over-and-rerun/
 
@@ -14661,6 +14671,13 @@ explains.
 
 ## 2026-12-03
 
+* **Update**: The AI assistant that drafted
+  [Keep a log of AI-assisted steps](tutorials/keep-an-ai-log.md),
+  [Say where your input data came from](tutorials/say-where-data-came-from.md), and
+  [State what AI did in your analysis](tutorials/state-what-ai-did.md)
+  followed each in MESA JupyterLab. The steps worked as written. Each gained a note
+  on what the editor does: a new Markdown cell needs Enter before typing, and the
+  text editor continues a list with `- `. No person has followed any of them.
 * **Creation**: A draft explainer, [How a language model answers](explainers/how-a-language-model-answers.md),
   and a draft tutorial,
   [Send one question to a language model through its API](tutorials/call-a-model-through-its-api.md).
