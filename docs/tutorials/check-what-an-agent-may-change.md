@@ -31,7 +31,7 @@ run it so that it changes nothing.
 
 **Time:** 10 minutes. **You need:** to have finished
 [Sign in and start an AI agent in a MESA app](start-an-ai-agent.md) in this app
-session. If the agent is open, type `/exit` first.
+session. If the agent is open, type `/exit` first. If you set up your key in this terminal, load it first: `source ~/.config/aiverde/env`.
 
 ## Steps
 
@@ -41,7 +41,7 @@ session. If the agent is open, type `/exit` first.
     mkdir -p ~/work/agent-test && cd ~/work/agent-test
     ```
 
-    You should see: the prompt, now ending `agent-test`.
+    You should see: the prompt, now with `agent-test` in it.
 
 2. Read the first rule of the default agent, `build`:
 

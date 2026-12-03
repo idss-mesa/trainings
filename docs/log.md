@@ -1,5 +1,18 @@
 # Directory Update Log
 
+## 2026-12-03
+
+* **Update**: The AI assistant that drafted
+  [Ask an agent three questions to learn its limits](tutorials/ask-an-agent-three-questions.md) and
+  [Treat what an agent reads as data, not instructions](tutorials/treat-what-an-agent-reads-as-data.md)
+  ran both in MESA JupyterLab and wrote in what it saw. The second gained a step: asked
+  a question the notes file could not answer, the agent once obeyed the planted line
+  and wrote a file. The first now starts in an empty folder. No person has followed
+  either page.
+* **Update**: [Check what an agent may change before you let it](tutorials/check-what-an-agent-may-change.md)
+  and the two pages above now say to run `source ~/.config/aiverde/env` if the key was
+  set up in the same terminal.
+
 ## 2026-11-30
 
 * **Creation**: Three draft tutorials on judging an AI agent before relying on it:
