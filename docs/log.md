@@ -2,6 +2,9 @@
 
 ## 2026-12-03
 
+* **Update**: [Send one question to a language model through its API](tutorials/call-a-model-through-its-api.md):
+  every command was run in MESA JupyterLab on 2026-12-03, and the page now gives what
+  the replies held, including the model's `reasoning_content` and its token count.
 * **Update**: The AI assistant that drafted
   [Keep a log of AI-assisted steps](tutorials/keep-an-ai-log.md),
   [Say where your input data came from](tutorials/say-where-data-came-from.md), and
