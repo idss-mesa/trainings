@@ -36,7 +36,8 @@ yourself, and a note of what the query leaves out.
 [Sign in and start an AI agent in a MESA app](start-an-ai-agent.md) in this app
 session, and the notebook from
 [Load a file from your Data Store into a notebook](load-a-file.md) with its first cell
-run.
+run. If you set up your key in this terminal, run `source ~/.config/aiverde/env` before
+you start the agent.
 
 ## Steps
 

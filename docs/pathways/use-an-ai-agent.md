@@ -60,7 +60,7 @@ If you have more time:
 - [Read back what an agent ran](../tutorials/read-what-an-agent-ran.md) (5 to 10 minutes)
 - [Ask an agent for a query, then run it yourself](../tutorials/ask-for-a-query-then-run-it.md) (10 minutes)
 - [Ask an agent three questions to learn its limits](../tutorials/ask-an-agent-three-questions.md) (10 minutes)
-- [Treat what an agent reads as data, not instructions](../tutorials/treat-what-an-agent-reads-as-data.md) (10 minutes)
+- [Treat what an agent reads as data, not instructions](../tutorials/treat-what-an-agent-reads-as-data.md) (15 minutes)
 - [Decide which steps of an analysis to hand to an agent](../tutorials/decide-what-to-hand-to-an-agent.md) (10 to 15 minutes)
 
 ## Ideas and practice
