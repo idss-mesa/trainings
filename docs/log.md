@@ -2,6 +2,13 @@
 
 ## 2026-12-03
 
+* **Update**: The AI assistant that drafted
+  [Keep a log of AI-assisted steps](tutorials/keep-an-ai-log.md),
+  [Say where your input data came from](tutorials/say-where-data-came-from.md), and
+  [State what AI did in your analysis](tutorials/state-what-ai-did.md)
+  followed each in MESA JupyterLab. The steps worked as written. Each gained a note
+  on what the editor does: a new Markdown cell needs Enter before typing, and the
+  text editor continues a list with `- `. No person has followed any of them.
 * **Creation**: A draft explainer, [How a language model answers](explainers/how-a-language-model-answers.md),
   and a draft tutorial,
   [Send one question to a language model through its API](tutorials/call-a-model-through-its-api.md).

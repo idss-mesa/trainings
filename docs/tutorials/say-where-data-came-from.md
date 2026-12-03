@@ -20,8 +20,9 @@ sources:
 # Say where your input data came from
 
 !!! warning "Draft: not yet validated"
-    Nobody has yet followed this tutorial in MESA JupyterLab, so a menu name may differ
-    there. [Tell us what you find](https://github.com/idss-mesa/trainings/issues).
+    The AI assistant that drafted this tutorial followed its steps in MESA JupyterLab
+    on 2026-12-03 and saw what is described. No person has yet followed it.
+    [Tell us what you find](https://github.com/idss-mesa/trainings/issues).
 
 A result can be repeated only by someone who can get the same data. A link alone is
 not enough: the page behind it changes, and it does not say whether the data may be
@@ -54,7 +55,9 @@ from, when you got it, which version it is, and what its license allows.
     - Changed since: nothing
     ```
 
-    You should see: six lines, each starting with what it records.
+    You should see: six lines, each starting with what it records. If you type them,
+    the editor starts each new line with `- ` for you; press Enter on an empty `- ` to
+    end the list.
 
 3. Correct **Retrieved** to the day you copied the files, not today's date, and say
    how you got them: a download cell, a command, or an upload from your computer.
@@ -97,4 +100,4 @@ folder.
 - [Hand your folder to a colleague and have them rerun it](hand-over-and-rerun.md)
 - Reference: [MESA JupyterLab](https://idss-mesa.github.io/docs/apps/jupyterlab/).
 
-*Not yet validated in MESA JupyterLab. Drafted with [AI assistance](../about/ai-disclosure.md) on 2026-11-15 from the MESA documentation and the JupyterLab documentation.*
+*Not yet validated by a person. Drafted with [AI assistance](../about/ai-disclosure.md) on 2026-11-15 and followed in MESA JupyterLab on 2026-12-03.*

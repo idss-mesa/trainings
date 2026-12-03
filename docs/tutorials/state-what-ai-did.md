@@ -20,8 +20,9 @@ sources:
 # State what AI did in your analysis
 
 !!! warning "Draft: not yet validated"
-    Nobody has yet followed this tutorial in MESA JupyterLab, so a menu name may differ
-    there. [Tell us what you find](https://github.com/idss-mesa/trainings/issues).
+    The AI assistant that drafted this tutorial followed its steps in MESA JupyterLab
+    on 2026-12-03 and saw what is described. No person has yet followed it.
+    [Tell us what you find](https://github.com/idss-mesa/trainings/issues).
 
 A reader of your result cannot tell which parts an AI assistant wrote unless you say
 so. "AI was used" tells them nothing they can check. A short section that names the
@@ -41,7 +42,8 @@ an assistant helped with.
 
     You should see: the README's text in an editor tab.
 
-2. Above `## Contact`, add a heading and one line for each tool you used:
+2. Click the blank line above `## Contact` and press Enter to make room. There, add a
+   heading and one line for each tool you used:
 
     ```markdown
     ## AI assistance
@@ -51,6 +53,8 @@ an assistant helped with.
     ```
 
     You should see: the tool's own name and the model name it reported, not "an AI".
+    Leave a blank line before `## Contact`: typed straight in front of it, the editor
+    turns that heading into a list item.
 
 3. Under it, list every step the assistant helped with, one line each. Say what you
    asked for and what you did with the answer:
@@ -103,4 +107,4 @@ tidy list from memory as if it were complete. Then start a log for what comes ne
 - If no assistant helped, say that too: `## AI assistance` followed by `None`.
 - Reference: [MESA JupyterLab](https://idss-mesa.github.io/docs/apps/jupyterlab/).
 
-*Not yet validated in MESA JupyterLab. Drafted with [AI assistance](../about/ai-disclosure.md) on 2026-11-18 from the MESA documentation and the JupyterLab documentation.*
+*Not yet validated by a person. Drafted with [AI assistance](../about/ai-disclosure.md) on 2026-11-18 and followed in MESA JupyterLab on 2026-12-03.*
