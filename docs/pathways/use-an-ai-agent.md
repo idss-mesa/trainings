@@ -4,7 +4,7 @@ title: "Use an AI agent and check what it says"
 description: "Test what an AI assistant tells you against the data, then start an agent of your own: 3 tutorials to start with, 20 minutes in all, and more for when you have time."
 tags: [pathway, use-an-ai-agent]
 status: draft
-generated: { by: "gen-pathways/1", at: "2026-12-03T00:00:00Z" }
+generated: { by: "gen-pathways/1", at: "2026-12-21T00:00:00Z" }
 stale_after: "2027-05-12T00:00:00Z"
 sources:
   - id: pathways
@@ -63,6 +63,7 @@ If you have more time:
 - [Treat what an agent reads as data, not instructions](../tutorials/treat-what-an-agent-reads-as-data.md) (15 minutes)
 - [Decide which steps of an analysis to hand to an agent](../tutorials/decide-what-to-hand-to-an-agent.md) (10 to 15 minutes)
 - [Send one question to a language model through its API](../tutorials/call-a-model-through-its-api.md) (10 minutes)
+- [Write a prompt that leaves less to chance](../tutorials/write-a-prompt.md) (10 minutes)
 
 ## Ideas and practice
 
