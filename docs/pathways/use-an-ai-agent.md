@@ -73,6 +73,7 @@ Pages that are not tutorials: an idea to read, or a run to judge. They do not co
 - [How a language model answers](../explainers/how-a-language-model-answers.md)
 - [What an agent is, and is not](../explainers/what-an-agent-is.md)
 - [How an agent reaches data: tools and MCP](../explainers/tools-and-mcp.md)
+- [From a language model to an agent: what changed, and what did not](../explainers/from-a-language-model-to-an-agent.md)
 - [Recalled or retrieved](../explainers/recalled-or-retrieved.md)
 - [Reading what an agent did](../explainers/reading-what-an-agent-did.md)
 - [When to stop and ask](../explainers/when-to-stop-and-ask.md)

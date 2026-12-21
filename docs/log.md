@@ -1,5 +1,15 @@
 # Directory Update Log
 
+## 2026-12-21
+
+* **Creation**: Added the explainer
+  [From a language model to an agent: what changed, and what did not](explainers/from-a-language-model-to-an-agent.md):
+  five stages from text continuation to long runs, each with its source and what a
+  reader still checks, one published measurement of the growth with its stated limits,
+  and two warnings that have held throughout. It joins the pathway
+  "Use an AI agent and check what it says" under "Read the idea". An AI assistant read
+  the sources; no person has yet read the page against them.
+
 ## 2026-12-03
 
 * **Update**: [Send one question to a language model through its API](tutorials/call-a-model-through-its-api.md):
