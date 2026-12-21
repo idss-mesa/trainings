@@ -4,7 +4,7 @@ title: "Every tutorial, by pathway point"
 description: "Every MESA tutorial under the five points of the learning pathway, from finding your way around to sharing work others can rerun, with the time each takes."
 tags: [pathway, tutorials, getting-started]
 status: draft
-generated: { by: "gen-pathways/1", at: "2026-12-03T00:00:00Z" }
+generated: { by: "gen-pathways/1", at: "2026-12-21T00:00:00Z" }
 stale_after: "2027-05-11T00:00:00Z"
 sources:
   - id: pathways
@@ -146,7 +146,7 @@ You can ask questions across files and tables, and show that combining them did 
 
 ## 4. Explore and verify
 
-*Explore with AI and verify.* You can work with an AI assistant and test what it tells you against the data. 19 tutorials, 180 to 195 minutes in all.
+*Explore with AI and verify.* You can work with an AI assistant and test what it tells you against the data. 20 tutorials, 190 to 205 minutes in all.
 
 1. [Sign in and start an AI agent in a MESA app](tutorials/start-an-ai-agent.md) (10 minutes)
 2. [See which tool servers your agent can use](tutorials/see-an-agents-tools.md) (5 minutes)
@@ -162,6 +162,7 @@ You can ask questions across files and tables, and show that combining them did 
 2. [Treat what an agent reads as data, not instructions](tutorials/treat-what-an-agent-reads-as-data.md) (15 minutes)
 3. [Decide which steps of an analysis to hand to an agent](tutorials/decide-what-to-hand-to-an-agent.md) (10 to 15 minutes)
 4. [Send one question to a language model through its API](tutorials/call-a-model-through-its-api.md) (10 minutes)
+5. [Write a prompt that leaves less to chance](tutorials/write-a-prompt.md) (10 minutes)
 
 ### Checks for any result
 

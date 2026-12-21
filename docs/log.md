@@ -2,6 +2,10 @@
 
 ## 2026-12-21
 
+* **Creation**: Added the draft tutorial
+  [Write a prompt that leaves less to chance](tutorials/write-a-prompt.md): the same
+  task asked vaguely and then with four parts stated. An AI assistant ran each prompt
+  twice in MESA JupyterLab on 2026-12-21; no person has followed the page.
 * **Creation**: Added the explainer
   [From a language model to an agent: what changed, and what did not](explainers/from-a-language-model-to-an-agent.md):
   five stages from text continuation to long runs, each with its source and what a

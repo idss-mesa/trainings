@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "revised": "2026-12-03",
+ "revised": "2026-12-21",
  "points": {
   "p1": {
    "title": "Orient and navigate",
@@ -562,7 +562,8 @@
       "ask-an-agent-three-questions",
       "treat-what-an-agent-reads-as-data",
       "decide-what-to-hand-to-an-agent",
-      "call-a-model-through-its-api"
+      "call-a-model-through-its-api",
+      "write-a-prompt"
      ]
     }
    ],
@@ -830,7 +831,8 @@
      "ask-an-agent-three-questions",
      "treat-what-an-agent-reads-as-data",
      "decide-what-to-hand-to-an-agent",
-     "call-a-model-through-its-api"
+     "call-a-model-through-its-api",
+     "write-a-prompt"
     ]
    },
    {
@@ -2250,6 +2252,20 @@
    "builds_on": [
     "load-a-file",
     "launch-jupyterlab"
+   ]
+  },
+  "write-a-prompt": {
+   "title": "Write a prompt that leaves less to chance",
+   "description": "Ask an AI agent in a MESA app for the same result twice, once vaguely and once with four parts stated, and compare what comes back.",
+   "outcome": "have two prompts for the same task, the replies to each, and a note of which of four parts each prompt stated.",
+   "point": "p4",
+   "min": 10,
+   "max": 10,
+   "status": "draft",
+   "revised": "2026-12-21T00:00:00Z",
+   "stale_after": "2027-06-21T00:00:00Z",
+   "builds_on": [
+    "start-an-ai-agent"
    ]
   },
   "write-a-readme": {

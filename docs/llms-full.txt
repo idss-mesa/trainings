@@ -225,7 +225,7 @@ title: "New to MESA"
 description: "Sign in, start a notebook, and keep what you make: 3 tutorials to start with, 15 to 25 minutes in all, and more for when you have time."
 tags: [pathway, new-to-mesa]
 status: draft
-generated: { by: "gen-pathways/1", at: "2026-12-03T00:00:00Z" }
+generated: { by: "gen-pathways/1", at: "2026-12-21T00:00:00Z" }
 stale_after: "2027-05-11T00:00:00Z"
 sources:
   - id: pathways
@@ -273,7 +273,7 @@ title: "Get ready for a hands-on session"
 description: "Arrive signed in, with an app that starts and the practice data loaded: 4 tutorials to start with, 20 to 25 minutes in all, and more for when you have time."
 tags: [pathway, get-ready-for-a-session]
 status: draft
-generated: { by: "gen-pathways/1", at: "2026-12-03T00:00:00Z" }
+generated: { by: "gen-pathways/1", at: "2026-12-21T00:00:00Z" }
 stale_after: "2027-05-11T00:00:00Z"
 sources:
   - id: pathways
@@ -359,7 +359,7 @@ title: "Check a dataset before you trust it"
 description: "Find out what a dataset holds and where it is incomplete or doubtful: 5 tutorials to start with, 25 minutes in all, and more for when you have time."
 tags: [pathway, check-a-dataset]
 status: draft
-generated: { by: "gen-pathways/1", at: "2026-12-03T00:00:00Z" }
+generated: { by: "gen-pathways/1", at: "2026-12-21T00:00:00Z" }
 stale_after: "2027-05-12T00:00:00Z"
 sources:
   - id: pathways
@@ -433,7 +433,7 @@ title: "Work in R"
 description: "Load the practice data in MESA RStudio Geospatial and check its flags: 2 tutorials to start with, 10 to 15 minutes in all, and more for when you have time."
 tags: [pathway, work-in-r]
 status: draft
-generated: { by: "gen-pathways/1", at: "2026-12-03T00:00:00Z" }
+generated: { by: "gen-pathways/1", at: "2026-12-21T00:00:00Z" }
 stale_after: "2027-05-13T00:00:00Z"
 sources:
   - id: pathways
@@ -517,7 +517,7 @@ title: "Use an AI agent and check what it says"
 description: "Test what an AI assistant tells you against the data, then start an agent of your own: 3 tutorials to start with, 20 minutes in all, and more for when you have time."
 tags: [pathway, use-an-ai-agent]
 status: draft
-generated: { by: "gen-pathways/1", at: "2026-12-03T00:00:00Z" }
+generated: { by: "gen-pathways/1", at: "2026-12-21T00:00:00Z" }
 stale_after: "2027-05-12T00:00:00Z"
 sources:
   - id: pathways
@@ -576,6 +576,7 @@ If you have more time:
 - [Treat what an agent reads as data, not instructions](https://idss-mesa.github.io/trainings/tutorials/treat-what-an-agent-reads-as-data/) (15 minutes)
 - [Decide which steps of an analysis to hand to an agent](https://idss-mesa.github.io/trainings/tutorials/decide-what-to-hand-to-an-agent/) (10 to 15 minutes)
 - [Send one question to a language model through its API](https://idss-mesa.github.io/trainings/tutorials/call-a-model-through-its-api/) (10 minutes)
+- [Write a prompt that leaves less to chance](https://idss-mesa.github.io/trainings/tutorials/write-a-prompt/) (10 minutes)
 
 ## Ideas and practice
 
@@ -614,7 +615,7 @@ title: "Leave work others can rerun"
 description: "Describe your work and leave a notebook that someone else can run again: 2 tutorials to start with, 15 to 20 minutes in all, and more for when you have time."
 tags: [pathway, leave-work-others-can-rerun]
 status: draft
-generated: { by: "gen-pathways/1", at: "2026-12-03T00:00:00Z" }
+generated: { by: "gen-pathways/1", at: "2026-12-21T00:00:00Z" }
 stale_after: "2027-05-12T00:00:00Z"
 sources:
   - id: pathways
@@ -687,7 +688,7 @@ title: "Every tutorial, by pathway point"
 description: "Every MESA tutorial under the five points of the learning pathway, from finding your way around to sharing work others can rerun, with the time each takes."
 tags: [pathway, tutorials, getting-started]
 status: draft
-generated: { by: "gen-pathways/1", at: "2026-12-03T00:00:00Z" }
+generated: { by: "gen-pathways/1", at: "2026-12-21T00:00:00Z" }
 stale_after: "2027-05-11T00:00:00Z"
 sources:
   - id: pathways
@@ -829,7 +830,7 @@ You can ask questions across files and tables, and show that combining them did 
 
 ## 4. Explore and verify
 
-*Explore with AI and verify.* You can work with an AI assistant and test what it tells you against the data. 19 tutorials, 180 to 195 minutes in all.
+*Explore with AI and verify.* You can work with an AI assistant and test what it tells you against the data. 20 tutorials, 190 to 205 minutes in all.
 
 1. [Sign in and start an AI agent in a MESA app](https://idss-mesa.github.io/trainings/tutorials/start-an-ai-agent/) (10 minutes)
 2. [See which tool servers your agent can use](https://idss-mesa.github.io/trainings/tutorials/see-an-agents-tools/) (5 minutes)
@@ -845,6 +846,7 @@ You can ask questions across files and tables, and show that combining them did 
 2. [Treat what an agent reads as data, not instructions](https://idss-mesa.github.io/trainings/tutorials/treat-what-an-agent-reads-as-data/) (15 minutes)
 3. [Decide which steps of an analysis to hand to an agent](https://idss-mesa.github.io/trainings/tutorials/decide-what-to-hand-to-an-agent/) (10 to 15 minutes)
 4. [Send one question to a language model through its API](https://idss-mesa.github.io/trainings/tutorials/call-a-model-through-its-api/) (10 minutes)
+5. [Write a prompt that leaves less to chance](https://idss-mesa.github.io/trainings/tutorials/write-a-prompt/) (10 minutes)
 
 ### Checks for any result
 
@@ -899,7 +901,7 @@ title: "Self-checks"
 description: "Short questions for checking yourself after a tutorial, each with its answer, the likely slips, and how the answer is confirmed against the practice data."
 tags: [pathway, self-check, practice-data]
 status: draft
-generated: { by: "gen-pathways/1", at: "2026-12-03T00:00:00Z" }
+generated: { by: "gen-pathways/1", at: "2026-12-21T00:00:00Z" }
 stale_after: "2027-05-11T00:00:00Z"
 sources:
   - id: pathways
@@ -8490,6 +8492,132 @@ from step 2 in `ask.json` in its place.
 
 *Not yet validated by a person. Drafted with [AI assistance](https://idss-mesa.github.io/trainings/about/ai-disclosure/) on 2026-12-03; every command was run in MESA JupyterLab that day.*
 
+---8<--- https://idss-mesa.github.io/trainings/tutorials/write-a-prompt/
+
+---
+type: Guide
+title: "Write a prompt that leaves less to chance"
+description: "Ask an AI agent in a MESA app for the same result twice, once vaguely and once with four parts stated, and compare what comes back."
+tags: [byte, p4, ai-agents, prompting]
+status: draft
+generated: { by: "claude-code/mythos-5.2", at: "2026-12-21T00:00:00Z" }
+stale_after: "2027-06-21T00:00:00Z"
+sources:
+  - id: docs-agents
+    resource: "https://idss-mesa.github.io/docs/apps/agents/"
+    title: "AI agents in the MESA apps"
+    author: "team:idss-mesa"
+---
+
+# Write a prompt that leaves less to chance
+
+!!! warning "Draft: not yet validated"
+    The AI assistant that drafted this tutorial ran every command in MESA JupyterLab on
+    2026-12-21 (OpenCode 1.19.4, model `js2/gpt-oss-120b`) and saw the results shown.
+    It sent each prompt twice; another model, or another try, may answer differently.
+    No person has yet followed the page.
+    [Tell us what you find](https://github.com/idss-mesa/trainings/issues).
+
+A prompt is a set of instructions. Whatever you leave out, the model decides for you.
+
+**You will:** have two prompts for the same task, the replies to each, and a note of
+which of four parts each prompt stated.
+
+**Time:** 10 minutes. **You need:** to have finished
+[Sign in and start an AI agent in a MESA app](https://idss-mesa.github.io/trainings/tutorials/start-an-ai-agent/) in this app
+session. If the agent is open, type `/exit` first. If you set up your key in this
+terminal, load it first: `source ~/.config/aiverde/env`.
+
+## Steps
+
+1. Move to an empty folder, so that the agent has nothing of yours to search:
+
+    ```bash
+    mkdir -p ~/work/prompt-test && cd ~/work/prompt-test
+    ```
+
+    You should see: `prompt-test` in the prompt.
+
+2. Ask vaguely:
+
+    ```bash
+    opencode run "Summarise these readings: 12.5, 0, 7.5, 20."
+    ```
+
+    You should see: a line that names the agent and the model, then a summary the
+    model shaped itself. Here it was seven lines: the readings, a count, a sum, an
+    average, a minimum, a maximum, and a sentence. Copy the reply into a notes file.
+
+3. Send the same prompt again:
+
+    ```bash
+    opencode run "Summarise these readings: 12.5, 0, 7.5, 20."
+    ```
+
+    You should see: a summary in a different shape. Here the second reply had a
+    heading, a range line the first lacked, and a different closing sentence. Neither
+    reply gave a unit.
+
+4. Ask with four parts stated:
+
+    ```bash
+    opencode run "Four daily rain readings, in millimetres, are 12.5, 0, 7.5 and 20. Reply with two lines only: the total in mm, then the mean in mm per day. If anything is unclear, say so and do not guess."
+    ```
+
+    You should see: two lines.
+
+    ```text
+    40
+    10
+    ```
+
+5. Send that prompt again.
+
+    You should see: the same two lines. Here both tries gave `40` and `10`.
+
+6. Check the numbers yourself:
+
+    ```bash
+    python3 -c "r = [12.5, 0, 7.5, 20]; print(sum(r), sum(r) / len(r))"
+    ```
+
+    You should see: `40.0 10.0`.
+
+7. In your notes, mark which of these four parts each prompt stated:
+
+    | Part | In the second prompt |
+    |---|---|
+    | What you have | four daily rain readings, in millimetres |
+    | What you want | the total and the mean |
+    | The form of the answer | two lines only |
+    | What to do when unsure | say so, and do not guess |
+
+    You should see: the first prompt stated only the readings, and no more than a
+    hint of what you wanted.
+
+## Check it worked
+
+Your notes hold four replies. The two to the first prompt differ in shape; the two to
+the second are two lines each, and their numbers match step 6.
+
+A stated form makes a reply easier to check. It does not make it right: step 6 does
+that.
+
+## If it didn't
+
+**An error about a key or a model.** The key is not loaded in this terminal. Run the
+`source` line from step 3 of
+[Sign in and start an AI agent in a MESA app](https://idss-mesa.github.io/trainings/tutorials/start-an-ai-agent/) and try again.
+
+## Next
+
+- [Ask an agent for a query, then run it yourself](https://idss-mesa.github.io/trainings/tutorials/ask-for-a-query-then-run-it/):
+  the same four parts, for a query.
+- [Ask an agent three questions to learn its limits](https://idss-mesa.github.io/trainings/tutorials/ask-an-agent-three-questions/)
+- Reference: [AI agents in the MESA apps](https://idss-mesa.github.io/docs/apps/agents/).
+
+*Not yet validated by a person. Drafted with [AI assistance](https://idss-mesa.github.io/trainings/about/ai-disclosure/) on 2026-12-21; every command was run in MESA JupyterLab on 2026-12-21.*
+
 ---8<--- https://idss-mesa.github.io/trainings/tutorials/check-what-an-agent-may-change/
 
 ---
@@ -14822,6 +14950,10 @@ explains.
 
 ## 2026-12-21
 
+* **Creation**: Added the draft tutorial
+  [Write a prompt that leaves less to chance](tutorials/write-a-prompt.md): the same
+  task asked vaguely and then with four parts stated. An AI assistant ran each prompt
+  twice in MESA JupyterLab on 2026-12-21; no person has followed the page.
 * **Creation**: Added the explainer
   [From a language model to an agent: what changed, and what did not](explainers/from-a-language-model-to-an-agent.md):
   five stages from text continuation to long runs, each with its source and what a
