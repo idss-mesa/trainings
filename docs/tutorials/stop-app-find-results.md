@@ -17,7 +17,8 @@ sources:
 
 !!! warning "Draft: not yet validated"
     These steps were followed on the live portal on 2026-11-13, on a newly created
-    account, by the AI assistant that drafted them. **View Results** was clicked on an
+    account, by the AI assistant that drafted them. Steps 1 to 3 were followed again on
+    2026-12-23, when the page listed analyses in rows. **View Results** was clicked on an
     earlier run, not this one. No person has yet followed them, so a screen may differ.
     [Tell us what you find](https://github.com/idss-mesa/trainings/issues).
 
@@ -34,23 +35,23 @@ your CPU-hour quota until it stops, so stop the ones you have finished with.
 
 1. In the portal's sidebar, click **Analyses**.
 
-    You should see: your app under **Running**, on a card with a **VICE** badge and the
-    time it has left.
+    You should see: your app under **Running Analyses**, on a row that shows when it
+    started and the time it has left.
 
     ![The Analyses page: quota badges, status cards, and running analyses](https://idss-mesa.github.io/docs/assets/portal/analyses-overview.webp)
 
-2. On that card, click **Save & Exit**, and click **OK** when the browser asks you
-   to confirm.
+2. At the end of that row, click the **…** button, then **Save & Exit**, and click
+   **OK** when the browser asks you to confirm.
 
-    You should see: the card's badge change to **Stopping**, its buttons disappear, and
+    You should see: the row's badge change to **Stopping**, its buttons disappear, and
     the message *Saving outputs and exiting…*. This takes up to a minute, and you do not
     need to click again.
 
 3. Wait for the page to update, then click the **Completed Analyses** heading to open
    that section.
 
-    You should see: your analysis first in the list, with a **Completed** badge and an
-    **Output** path.
+    You should see: your analysis first in the list, with the times it started and
+    ended.
 
 4. On the completed analysis, click **View Results**.
 
@@ -93,4 +94,4 @@ start the app again with the same settings.
   and ["Find the results"](https://idss-mesa.github.io/docs/portal/analyses/#find-the-results),
   which also cover **Extend Time**, **Monitor**, and failed analyses.
 
-*Not yet validated by a person. Drafted with [AI assistance](../about/ai-disclosure.md) on 2026-11-11 from the MESA documentation and followed once on the live portal on 2026-11-13.*
+*Not yet validated by a person. Drafted with [AI assistance](../about/ai-disclosure.md) on 2026-11-11 from the MESA documentation and followed on the live portal on 2026-11-13; steps 1 to 3 again on 2026-12-23.*
