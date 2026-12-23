@@ -33,7 +33,8 @@ and a language model to think with.
 
 **Time:** 10 minutes. **You need:** [MESA JupyterLab running](launch-jupyterlab.md),
 and an API key for [CyVerse AI Verde](https://aiverde-docs.cyverse.ai/), which you get
-at <https://chat.cyverse.ai> under **Course → API Key**.
+at <https://chat.cyverse.ai>: on your course's card click **Details**, then the
+**API Key** tab. The key is hidden until you click the eye button beside it.
 
 ## Steps
 
