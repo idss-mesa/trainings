@@ -31,6 +31,10 @@ your CPU-hour quota until it stops, so stop the ones you have finished with.
 [MESA JupyterLab](launch-jupyterlab.md), with the work you want to keep already
 [saved in your Data Store](save-your-work.md).
 
+**Prefer to watch?** [A two-minute video](https://youtu.be/6s36IZfEYIs) on YouTube starts
+MESA JupyterLab, then stops it as in steps 1 to 3. Its narration is AI-generated and is not
+covered by this site's CC BY 4.0 licence.
+
 ## Steps
 
 1. In the portal's sidebar, click **Analyses**.

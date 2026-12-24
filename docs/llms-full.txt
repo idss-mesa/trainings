@@ -1289,6 +1289,10 @@ sources:
 **Time:** 5 minutes. **You need:** a web browser and a CyVerse account. If you do not
 have one, register free at <https://user.cyverse.org> before you start.
 
+**Prefer to watch?** [A two-minute video of these steps](https://youtu.be/ne4g51qSOG0)
+is on YouTube. Its narration is AI-generated and is not
+covered by this site's CC BY 4.0 licence.
+
 ## Steps
 
 1. Open <https://mesa.cyverse.org>.
@@ -1543,6 +1547,10 @@ know how to tell when it has said yes.
 [signed in to the MESA Portal](https://idss-mesa.github.io/trainings/tutorials/sign-in/). Do this at least two days before you need
 an app.
 
+**Prefer to watch?** [A two-minute video of these steps](https://youtu.be/DBQuHR3RwsQ)
+is on YouTube; it stops short of sending the request. Its narration is AI-generated and is not
+covered by this site's CC BY 4.0 licence.
+
 ## Steps
 
 1. In the portal's sidebar, click **Applications**. On the **MESA JupyterLab** card,
@@ -1651,6 +1659,10 @@ files available inside it.
 
 **Time:** 5 to 10 minutes, most of it waiting for the app to start. **You need:** to be
 [signed in to the MESA Portal](https://idss-mesa.github.io/trainings/tutorials/sign-in/).
+
+**Prefer to watch?** [A two-minute video](https://youtu.be/6s36IZfEYIs) on YouTube shows
+these steps, then how to stop the app. Its narration is AI-generated and is not
+covered by this site's CC BY 4.0 licence.
 
 ## Steps
 
@@ -1867,6 +1879,10 @@ your CPU-hour quota until it stops, so stop the ones you have finished with.
 **Time:** 5 minutes. **You need:** a running app, such as
 [MESA JupyterLab](https://idss-mesa.github.io/trainings/tutorials/launch-jupyterlab/), with the work you want to keep already
 [saved in your Data Store](https://idss-mesa.github.io/trainings/tutorials/save-your-work/).
+
+**Prefer to watch?** [A two-minute video](https://youtu.be/6s36IZfEYIs) on YouTube starts
+MESA JupyterLab, then stops it as in steps 1 to 3. Its narration is AI-generated and is not
+covered by this site's CC BY 4.0 licence.
 
 ## Steps
 
