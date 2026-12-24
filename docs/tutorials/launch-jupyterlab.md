@@ -31,6 +31,10 @@ files available inside it.
 **Time:** 5 to 10 minutes, most of it waiting for the app to start. **You need:** to be
 [signed in to the MESA Portal](sign-in.md).
 
+**Prefer to watch?** [A two-minute video](https://youtu.be/6s36IZfEYIs) on YouTube shows
+these steps, then how to stop the app. Its narration is AI-generated and is not
+covered by this site's CC BY 4.0 licence.
+
 ## Steps
 
 1. In the portal's sidebar, click **Applications**.

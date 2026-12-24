@@ -33,6 +33,10 @@ know how to tell when it has said yes.
 [signed in to the MESA Portal](sign-in.md). Do this at least two days before you need
 an app.
 
+**Prefer to watch?** [A two-minute video of these steps](https://youtu.be/DBQuHR3RwsQ)
+is on YouTube; it stops short of sending the request. Its narration is AI-generated and is not
+covered by this site's CC BY 4.0 licence.
+
 ## Steps
 
 1. In the portal's sidebar, click **Applications**. On the **MESA JupyterLab** card,

@@ -25,6 +25,10 @@ sources:
 **Time:** 5 minutes. **You need:** a web browser and a CyVerse account. If you do not
 have one, register free at <https://user.cyverse.org> before you start.
 
+**Prefer to watch?** [A two-minute video of these steps](https://youtu.be/ne4g51qSOG0)
+is on YouTube. Its narration is AI-generated and is not
+covered by this site's CC BY 4.0 licence.
+
 ## Steps
 
 1. Open <https://mesa.cyverse.org>.
